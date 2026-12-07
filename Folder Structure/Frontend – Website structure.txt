@@ -1,0 +1,68 @@
+Backend – Node.js + Express.js
+
+backend/
+│
+├── server.js
+├── package.json
+├── .env
+│
+├── config/
+│   ├── database.js
+│   ├── cors.js
+│   └── config.js
+│
+├── routes/
+│   ├── auth.routes.js
+│   ├── user.routes.js
+│   ├── hotel.routes.js
+│   ├── room.routes.js
+│   ├── booking.routes.js
+│   ├── payment.routes.js
+│   ├── wishlist.routes.js
+│   ├── review.routes.js
+│   ├── hotel-admin.routes.js
+│   ├── super-admin.routes.js
+│   ├── recommendation.routes.js
+│   ├── forecasting.routes.js
+│   └── chatbot.routes.js
+│
+├── controllers/
+│   ├── auth.controller.js
+│   ├── user.controller.js
+│   ├── hotel.controller.js
+│   ├── room.controller.js
+│   ├── booking.controller.js
+│   ├── payment.controller.js
+│   ├── hotel-admin.controller.js
+│   ├── super-admin.controller.js
+│   └── ai.controller.js
+│
+├── models/
+│   ├── user.model.js
+│   ├── hotel.model.js
+│   ├── room.model.js
+│   ├── booking.model.js
+│   ├── payment.model.js
+│   └── review.model.js
+│
+├── middleware/
+│   ├── auth.middleware.js
+│   ├── role.middleware.js
+│   ├── hotel-access.middleware.js
+│   ├── error.middleware.js
+│   └── upload.middleware.js
+│
+├── services/
+│   ├── hotel.service.js
+│   ├── booking.service.js
+│   ├── payment.service.js
+│   ├── recommendation.service.js
+│   ├── forecasting.service.js
+│   └── chatbot.service.js
+│
+├── utils/
+│   ├── response.js
+│   ├── validators.js
+│   └── helpers.js
+│
+└── uploads/
