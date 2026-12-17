@@ -1,0 +1,981 @@
+{
+ "hotels": [
+  {
+   "id": "h1",
+   "name": "Marine Drive Grand",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Marine Drive, Nariman Point",
+   "address": "Marine Drive, Nariman Point, Mumbai, Maharashtra, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.8,
+   "reviewCount": 305,
+   "hue": 190,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "Marine Drive Grand is a luxury stay at Marine Drive, Nariman Point, Mumbai. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80000 10000",
+   "email": "reservations1@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h1.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h2",
+   "name": "Connaught Crown",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "area": "Connaught Place",
+   "address": "Connaught Place, New Delhi, Delhi, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 305,
+   "hue": 175,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "Connaught Crown is a luxury stay at Connaught Place, New Delhi. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80137 10911",
+   "email": "reservations2@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h2.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h3",
+   "name": "Amber Haveli Palace",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "area": "C-Scheme, near Hawa Mahal",
+   "address": "C-Scheme, near Hawa Mahal, Jaipur, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.8,
+   "reviewCount": 305,
+   "hue": 20,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Amber Haveli Palace is a heritage stay at C-Scheme, near Hawa Mahal, Jaipur. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80274 11822",
+   "email": "reservations3@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h3.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h4",
+   "name": "Lake Pichola Retreat",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "area": "City Palace Road",
+   "address": "City Palace Road, Udaipur, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 305,
+   "hue": 195,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Lake Pichola Retreat is a heritage stay at City Palace Road, Udaipur. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80411 12733",
+   "email": "reservations4@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h4.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h5",
+   "name": "Calangute Sands Resort",
+   "city": "Goa",
+   "state": "Goa",
+   "area": "Calangute Beach",
+   "address": "Calangute Beach, Goa, India",
+   "category": "Beach",
+   "stars": 4,
+   "rating": 4.5,
+   "reviewCount": 268,
+   "hue": 185,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Private Beach",
+    "Water Sports",
+    "Beach Bar",
+    "Pool"
+   ],
+   "description": "Calangute Sands Resort is a beach stay at Calangute Beach, Goa. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80548 13644",
+   "email": "reservations5@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h5.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h6",
+   "name": "Alleppey Backwater Bliss",
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "area": "Punnamada Lake",
+   "address": "Punnamada Lake, Alappuzha, Kerala, India",
+   "category": "Resort",
+   "stars": 4,
+   "rating": 4.6,
+   "reviewCount": 268,
+   "hue": 160,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Houseboat Cruise",
+    "Ayurveda Spa",
+    "Yoga Deck",
+    "Pool"
+   ],
+   "description": "Alleppey Backwater Bliss is a resort stay at Punnamada Lake, Alappuzha. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80685 14555",
+   "email": "reservations6@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h6.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h7",
+   "name": "Taj Ganj Heritage Inn",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "area": "Taj East Gate",
+   "address": "Taj East Gate, Agra, Uttar Pradesh, India",
+   "category": "Heritage",
+   "stars": 4,
+   "rating": 4.4,
+   "reviewCount": 268,
+   "hue": 28,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Taj Ganj Heritage Inn is a heritage stay at Taj East Gate, Agra. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80822 15466",
+   "email": "reservations7@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h7.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h8",
+   "name": "Assi Ghat Haveli",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "area": "Assi Ghat",
+   "address": "Assi Ghat, Varanasi, Uttar Pradesh, India",
+   "category": "Heritage",
+   "stars": 4,
+   "rating": 4.5,
+   "reviewCount": 268,
+   "hue": 35,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Assi Ghat Haveli is a heritage stay at Assi Ghat, Varanasi. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 80959 16377",
+   "email": "reservations8@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h8.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h9",
+   "name": "Mall Road Snow Lodge",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "area": "The Mall Road",
+   "address": "The Mall Road, Shimla, Himachal Pradesh, India",
+   "category": "Hill",
+   "stars": 4,
+   "rating": 4.3,
+   "reviewCount": 268,
+   "hue": 205,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Mountain View",
+    "Bonfire",
+    "Trek Desk",
+    "Fireplace"
+   ],
+   "description": "Mall Road Snow Lodge is a hill stay at The Mall Road, Shimla. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81096 17288",
+   "email": "reservations9@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h9.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h10",
+   "name": "Laxman Jhula Riverside",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "area": "Tapovan",
+   "address": "Tapovan, Rishikesh, Uttarakhand, India",
+   "category": "River",
+   "stars": 3,
+   "rating": 4.4,
+   "reviewCount": 231,
+   "hue": 170,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Yoga & Meditation",
+    "Ganga Aarti View",
+    "Cafe",
+    "Guided Tours"
+   ],
+   "description": "Laxman Jhula Riverside is a river stay at Tapovan, Rishikesh. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81233 18199",
+   "email": "reservations10@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h10.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h11",
+   "name": "MG Road Tech Suites",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "MG Road",
+   "address": "MG Road, Bengaluru, Karnataka, India",
+   "category": "Business",
+   "stars": 4,
+   "rating": 4.5,
+   "reviewCount": 268,
+   "hue": 180,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Business Centre",
+    "Gym",
+    "Conference Hall",
+    "Airport Transfer"
+   ],
+   "description": "MG Road Tech Suites is a business stay at MG Road, Bengaluru. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81370 19110",
+   "email": "reservations11@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h11.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h12",
+   "name": "Sabarmati Riverfront Grand",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "area": "Riverfront, Ellis Bridge",
+   "address": "Riverfront, Ellis Bridge, Ahmedabad, Gujarat, India",
+   "category": "Business",
+   "stars": 5,
+   "rating": 4.6,
+   "reviewCount": 305,
+   "hue": 178,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Business Centre",
+    "Gym",
+    "Conference Hall",
+    "Airport Transfer"
+   ],
+   "description": "Sabarmati Riverfront Grand is a business stay at Riverfront, Ellis Bridge, Ahmedabad. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81507 20021",
+   "email": "reservations12@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h12.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h13",
+   "name": "Park Street Colonial",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Park Street",
+   "address": "Park Street, Kolkata, West Bengal, India",
+   "category": "Heritage",
+   "stars": 4,
+   "rating": 4.4,
+   "reviewCount": 268,
+   "hue": 15,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Park Street Colonial is a heritage stay at Park Street, Kolkata. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81644 20932",
+   "email": "reservations13@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h13.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h14",
+   "name": "Banjara Hills Pearl",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "area": "Banjara Hills",
+   "address": "Banjara Hills, Hyderabad, Telangana, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.6,
+   "reviewCount": 305,
+   "hue": 188,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "Banjara Hills Pearl is a luxury stay at Banjara Hills, Hyderabad. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81781 21843",
+   "email": "reservations14@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h14.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h15",
+   "name": "Marina Bay Residency",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "area": "Marina Beach Road",
+   "address": "Marina Beach Road, Chennai, Tamil Nadu, India",
+   "category": "Business",
+   "stars": 4,
+   "rating": 4.3,
+   "reviewCount": 268,
+   "hue": 200,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Business Centre",
+    "Gym",
+    "Conference Hall",
+    "Airport Transfer"
+   ],
+   "description": "Marina Bay Residency is a business stay at Marina Beach Road, Chennai. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 81918 22754",
+   "email": "reservations15@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h15.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h16",
+   "name": "Tea Garden Mist",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "area": "Mall Road",
+   "address": "Mall Road, Darjeeling, West Bengal, India",
+   "category": "Hill",
+   "stars": 4,
+   "rating": 4.5,
+   "reviewCount": 268,
+   "hue": 150,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Mountain View",
+    "Bonfire",
+    "Trek Desk",
+    "Fireplace"
+   ],
+   "description": "Tea Garden Mist is a hill stay at Mall Road, Darjeeling. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 82055 23665",
+   "email": "reservations16@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h16.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h17",
+   "name": "Rann Tent Resort",
+   "city": "Kutch",
+   "state": "Gujarat",
+   "area": "White Rann, Dhordo",
+   "address": "White Rann, Dhordo, Kutch, Gujarat, India",
+   "category": "Resort",
+   "stars": 4,
+   "rating": 4.2,
+   "reviewCount": 0,
+   "hue": 40,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Houseboat Cruise",
+    "Ayurveda Spa",
+    "Yoga Deck",
+    "Pool"
+   ],
+   "description": "Rann Tent Resort is a resort stay at White Rann, Dhordo, Kutch. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 82192 24576",
+   "email": "reservations17@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h17.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h18",
+   "name": "Konark Beach Retreat",
+   "city": "Puri",
+   "state": "Odisha",
+   "area": "Swargadwar Beach",
+   "address": "Swargadwar Beach, Puri, Odisha, India",
+   "category": "Beach",
+   "stars": 4,
+   "rating": 4.2,
+   "reviewCount": 0,
+   "hue": 195,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Private Beach",
+    "Water Sports",
+    "Beach Bar",
+    "Pool"
+   ],
+   "description": "Konark Beach Retreat is a beach stay at Swargadwar Beach, Puri. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 82329 25487",
+   "email": "reservations18@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h18.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h19",
+   "name": "Hampi Heritage Stay",
+   "city": "Hampi",
+   "state": "Karnataka",
+   "area": "Virupapura Gaddi",
+   "address": "Virupapura Gaddi, Hampi, Karnataka, India",
+   "category": "Heritage",
+   "stars": 3,
+   "rating": 4.2,
+   "reviewCount": 0,
+   "hue": 25,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Hampi Heritage Stay is a heritage stay at Virupapura Gaddi, Hampi. Warm Indian hospitality, curated local experiences and effortless check-in, all in one place.",
+   "phone": "+91 82466 26398",
+   "email": "reservations19@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/h19.svg",
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  }
+ ],
+ "destinations": [
+  {
+   "id": "d1",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "tagline": "City of dreams by the sea",
+   "featured": true,
+   "image": "assets/images/destinations/mumbai.svg"
+  },
+  {
+   "id": "d2",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "tagline": "Heritage meets the capital",
+   "featured": true,
+   "image": "assets/images/destinations/new-delhi.svg"
+  },
+  {
+   "id": "d3",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "tagline": "The Pink City",
+   "featured": true,
+   "image": "assets/images/destinations/jaipur.svg"
+  },
+  {
+   "id": "d4",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "tagline": "City of lakes",
+   "featured": true,
+   "image": "assets/images/destinations/udaipur.svg"
+  },
+  {
+   "id": "d5",
+   "city": "Goa",
+   "state": "Goa",
+   "tagline": "Sun, sand and susegad",
+   "featured": true,
+   "image": "assets/images/destinations/goa.svg"
+  },
+  {
+   "id": "d6",
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "tagline": "Venice of the East",
+   "featured": true,
+   "image": "assets/images/destinations/alappuzha.svg"
+  },
+  {
+   "id": "d7",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "tagline": "Home of the Taj Mahal",
+   "featured": true,
+   "image": "assets/images/destinations/agra.svg"
+  },
+  {
+   "id": "d8",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "tagline": "The spiritual capital",
+   "featured": true,
+   "image": "assets/images/destinations/varanasi.svg"
+  },
+  {
+   "id": "d9",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "tagline": "Queen of the hills",
+   "featured": false,
+   "image": "assets/images/destinations/shimla.svg"
+  },
+  {
+   "id": "d10",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "tagline": "Yoga capital of the world",
+   "featured": false,
+   "image": "assets/images/destinations/rishikesh.svg"
+  },
+  {
+   "id": "d11",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "tagline": "Garden city and tech hub",
+   "featured": false,
+   "image": "assets/images/destinations/bengaluru.svg"
+  },
+  {
+   "id": "d12",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "tagline": "UNESCO heritage city",
+   "featured": false,
+   "image": "assets/images/destinations/ahmedabad.svg"
+  },
+  {
+   "id": "d13",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "tagline": "City of joy",
+   "featured": false,
+   "image": "assets/images/destinations/kolkata.svg"
+  },
+  {
+   "id": "d14",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "tagline": "City of pearls",
+   "featured": false,
+   "image": "assets/images/destinations/hyderabad.svg"
+  },
+  {
+   "id": "d15",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "tagline": "Gateway to the south",
+   "featured": false,
+   "image": "assets/images/destinations/chennai.svg"
+  },
+  {
+   "id": "d16",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "tagline": "Tea gardens and Himalayan views",
+   "featured": false,
+   "image": "assets/images/destinations/darjeeling.svg"
+  },
+  {
+   "id": "d17",
+   "city": "Kutch",
+   "state": "Gujarat",
+   "tagline": "Discover something new",
+   "featured": false,
+   "image": "assets/images/destinations/kutch.svg"
+  },
+  {
+   "id": "d18",
+   "city": "Puri",
+   "state": "Odisha",
+   "tagline": "Discover something new",
+   "featured": false,
+   "image": "assets/images/destinations/puri.svg"
+  },
+  {
+   "id": "d19",
+   "city": "Hampi",
+   "state": "Karnataka",
+   "tagline": "Discover something new",
+   "featured": false,
+   "image": "assets/images/destinations/hampi.svg"
+  }
+ ],
+ "facilities": [
+  {
+   "id": "f1",
+   "name": "Free WiFi",
+   "icon": "📶"
+  },
+  {
+   "id": "f2",
+   "name": "Air Conditioning",
+   "icon": "❄️"
+  },
+  {
+   "id": "f3",
+   "name": "Breakfast",
+   "icon": "🍳"
+  },
+  {
+   "id": "f4",
+   "name": "24x7 Room Service",
+   "icon": "🛎️"
+  },
+  {
+   "id": "f5",
+   "name": "Spa",
+   "icon": "💆"
+  },
+  {
+   "id": "f6",
+   "name": "Infinity Pool",
+   "icon": "🏊"
+  },
+  {
+   "id": "f7",
+   "name": "Pool",
+   "icon": "🏊"
+  },
+  {
+   "id": "f8",
+   "name": "Fine Dining",
+   "icon": "🍽️"
+  },
+  {
+   "id": "f9",
+   "name": "Airport Transfer",
+   "icon": "🚐"
+  },
+  {
+   "id": "f10",
+   "name": "Heritage Walk",
+   "icon": "🚶"
+  },
+  {
+   "id": "f11",
+   "name": "Rooftop Dining",
+   "icon": "🌇"
+  },
+  {
+   "id": "f12",
+   "name": "Cultural Evenings",
+   "icon": "💃"
+  },
+  {
+   "id": "f13",
+   "name": "Courtyard",
+   "icon": "🏛️"
+  },
+  {
+   "id": "f14",
+   "name": "Private Beach",
+   "icon": "🏖️"
+  },
+  {
+   "id": "f15",
+   "name": "Water Sports",
+   "icon": "🏄"
+  },
+  {
+   "id": "f16",
+   "name": "Beach Bar",
+   "icon": "🍹"
+  },
+  {
+   "id": "f17",
+   "name": "Mountain View",
+   "icon": "🏔️"
+  },
+  {
+   "id": "f18",
+   "name": "Bonfire",
+   "icon": "🔥"
+  },
+  {
+   "id": "f19",
+   "name": "Trek Desk",
+   "icon": "🥾"
+  },
+  {
+   "id": "f20",
+   "name": "Fireplace",
+   "icon": "🪵"
+  },
+  {
+   "id": "f21",
+   "name": "Business Centre",
+   "icon": "💼"
+  },
+  {
+   "id": "f22",
+   "name": "Gym",
+   "icon": "🏋️"
+  },
+  {
+   "id": "f23",
+   "name": "Conference Hall",
+   "icon": "🎤"
+  },
+  {
+   "id": "f24",
+   "name": "Houseboat Cruise",
+   "icon": "🛶"
+  },
+  {
+   "id": "f25",
+   "name": "Ayurveda Spa",
+   "icon": "🌿"
+  },
+  {
+   "id": "f26",
+   "name": "Yoga Deck",
+   "icon": "🧘"
+  },
+  {
+   "id": "f27",
+   "name": "Yoga & Meditation",
+   "icon": "🧘"
+  },
+  {
+   "id": "f28",
+   "name": "Ganga Aarti View",
+   "icon": "🪔"
+  },
+  {
+   "id": "f29",
+   "name": "Cafe",
+   "icon": "☕"
+  },
+  {
+   "id": "f30",
+   "name": "Guided Tours",
+   "icon": "🧭"
+  },
+  {
+   "id": "f31",
+   "name": "Parking",
+   "icon": "🅿️"
+  },
+  {
+   "id": "f32",
+   "name": "Pet Friendly",
+   "icon": "🐾"
+  },
+  {
+   "id": "f33",
+   "name": "EV Charging",
+   "icon": "🔌"
+  },
+  {
+   "id": "f34",
+   "name": "Laundry",
+   "icon": "🧺"
+  },
+  {
+   "id": "f35",
+   "name": "Kids Play Area",
+   "icon": "🎠"
+  }
+ ]
+}

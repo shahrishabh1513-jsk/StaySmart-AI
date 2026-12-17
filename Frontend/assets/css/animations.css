@@ -1,0 +1,18 @@
+.loader{display:flex;gap:8px;justify-content:center;padding:120px}.loader span{width:12px;height:12px;border-radius:50%;background:var(--teal);animation:bounce 1s infinite}.loader span:nth-child(2){animation-delay:.15s}.loader span:nth-child(3){animation-delay:.3s}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.96)}}@keyframes float{50%{transform:translateY(-10px)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes fade{from{opacity:0}}@keyframes pop{from{opacity:0;transform:scale(.92)}}@keyframes bounce{50%{transform:translateY(-12px)}}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(20,148,140,.5)}50%{box-shadow:0 0 0 14px rgba(20,148,140,0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@keyframes shimmer{to{background-position:-200% 0}}
+/* ===== Brand loader (line draws a hotel skyline, logo wipes in, line retracts: inspired by the handwriting-loading reference) ===== */
+#ss-loader{font-family:"Plus Jakarta Sans",system-ui,sans-serif;position:fixed;inset:0;z-index:9999;background:var(--cream);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s}
+html.loading #ss-loader,#ss-loader.show{opacity:1;pointer-events:all}
+html.loading body{visibility:hidden}
+.ld-box{display:flex;flex-direction:column;align-items:center;gap:6px;width:min(420px,86vw)}.ld-svg{width:100%;overflow:visible}
+.ld-line{fill:none;stroke:url(#ldg);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ldDraw 2.4s cubic-bezier(.6,0,.3,1) infinite}
+.ld-logo{width:74%;opacity:0;animation:ldLogo 2.4s cubic-bezier(.6,0,.3,1) infinite}
+.ld-txt{margin-top:8px;font-weight:600;color:var(--muted);font-size:13px;letter-spacing:.3px}
+@keyframes ldDraw{0%{stroke-dashoffset:1}45%,58%{stroke-dashoffset:0}100%{stroke-dashoffset:-1}}
+@keyframes ldLogo{0%,12%{opacity:0;clip-path:inset(0 100% 0 0)}45%,58%{opacity:1;clip-path:inset(0 0 0 0)}100%{opacity:0;clip-path:inset(0 0 0 100%)}}
+.checkw{width:92px;height:92px;margin:0 auto 14px}.checkw circle{fill:none;stroke:var(--ok);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:ldD .8s .1s forwards}.checkw path{fill:none;stroke:var(--ok);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ldD .5s .7s forwards}@keyframes ldD{to{stroke-dashoffset:0}}
+.bar{transform-origin:bottom;animation:growY .8s both}@keyframes growY{from{transform:scaleY(0)}}
+@media(prefers-reduced-motion:reduce){.ld-line{stroke-dashoffset:0}.ld-logo{opacity:1;clip-path:none}}

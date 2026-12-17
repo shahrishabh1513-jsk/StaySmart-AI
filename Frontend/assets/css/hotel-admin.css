@@ -1,0 +1,4 @@
+/* Hotel admin theme: fresh teal sidebar accents */
+.role-hotel .side a.on{background:linear-gradient(135deg,var(--ink),var(--teal))}.role-hotel .side .sfoot{background:var(--mist)}.role-hotel .topbar h1{color:var(--ink)}
+.price-card{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr auto;gap:12px;align-items:end;padding:14px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.sugg{background:var(--mist);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--ink)}

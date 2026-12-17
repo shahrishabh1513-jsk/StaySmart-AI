@@ -1,0 +1,914 @@
+[
+ {
+  "id": "h1-r1",
+  "hotelId": "h1",
+  "type": "Deluxe Room",
+  "price": 9800,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h1-r2",
+  "hotelId": "h1",
+  "type": "Premium Suite",
+  "price": 15700,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h1-r3",
+  "hotelId": "h1",
+  "type": "Royal Suite",
+  "price": 25500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h2-r1",
+  "hotelId": "h2",
+  "type": "Deluxe Room",
+  "price": 8600,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h2-r2",
+  "hotelId": "h2",
+  "type": "Premium Suite",
+  "price": 13750,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h2-r3",
+  "hotelId": "h2",
+  "type": "Royal Suite",
+  "price": 22350,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h3-r1",
+  "hotelId": "h3",
+  "type": "Deluxe Room",
+  "price": 7400,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h3-r2",
+  "hotelId": "h3",
+  "type": "Premium Suite",
+  "price": 11850,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h3-r3",
+  "hotelId": "h3",
+  "type": "Royal Suite",
+  "price": 19250,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h4-r1",
+  "hotelId": "h4",
+  "type": "Deluxe Room",
+  "price": 10500,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h4-r2",
+  "hotelId": "h4",
+  "type": "Premium Suite",
+  "price": 16800,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h4-r3",
+  "hotelId": "h4",
+  "type": "Royal Suite",
+  "price": 27300,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h5-r1",
+  "hotelId": "h5",
+  "type": "Deluxe Room",
+  "price": 5200,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h5-r2",
+  "hotelId": "h5",
+  "type": "Premium Suite",
+  "price": 8300,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h5-r3",
+  "hotelId": "h5",
+  "type": "Royal Suite",
+  "price": 13500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h6-r1",
+  "hotelId": "h6",
+  "type": "Deluxe Room",
+  "price": 6100,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h6-r2",
+  "hotelId": "h6",
+  "type": "Premium Suite",
+  "price": 9750,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h6-r3",
+  "hotelId": "h6",
+  "type": "Royal Suite",
+  "price": 15850,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h7-r1",
+  "hotelId": "h7",
+  "type": "Deluxe Room",
+  "price": 3800,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h7-r2",
+  "hotelId": "h7",
+  "type": "Premium Suite",
+  "price": 6100,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h7-r3",
+  "hotelId": "h7",
+  "type": "Royal Suite",
+  "price": 9900,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h8-r1",
+  "hotelId": "h8",
+  "type": "Deluxe Room",
+  "price": 3400,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h8-r2",
+  "hotelId": "h8",
+  "type": "Premium Suite",
+  "price": 5450,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h8-r3",
+  "hotelId": "h8",
+  "type": "Royal Suite",
+  "price": 8850,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h9-r1",
+  "hotelId": "h9",
+  "type": "Deluxe Room",
+  "price": 4300,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h9-r2",
+  "hotelId": "h9",
+  "type": "Premium Suite",
+  "price": 6900,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h9-r3",
+  "hotelId": "h9",
+  "type": "Royal Suite",
+  "price": 11200,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h10-r1",
+  "hotelId": "h10",
+  "type": "Deluxe Room",
+  "price": 2600,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h10-r2",
+  "hotelId": "h10",
+  "type": "Premium Suite",
+  "price": 4150,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h10-r3",
+  "hotelId": "h10",
+  "type": "Royal Suite",
+  "price": 6750,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h11-r1",
+  "hotelId": "h11",
+  "type": "Deluxe Room",
+  "price": 5600,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h11-r2",
+  "hotelId": "h11",
+  "type": "Premium Suite",
+  "price": 8950,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h11-r3",
+  "hotelId": "h11",
+  "type": "Royal Suite",
+  "price": 14550,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h12-r1",
+  "hotelId": "h12",
+  "type": "Deluxe Room",
+  "price": 5900,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h12-r2",
+  "hotelId": "h12",
+  "type": "Premium Suite",
+  "price": 9450,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h12-r3",
+  "hotelId": "h12",
+  "type": "Royal Suite",
+  "price": 15350,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h13-r1",
+  "hotelId": "h13",
+  "type": "Deluxe Room",
+  "price": 4600,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h13-r2",
+  "hotelId": "h13",
+  "type": "Premium Suite",
+  "price": 7350,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h13-r3",
+  "hotelId": "h13",
+  "type": "Royal Suite",
+  "price": 11950,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h14-r1",
+  "hotelId": "h14",
+  "type": "Deluxe Room",
+  "price": 7200,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h14-r2",
+  "hotelId": "h14",
+  "type": "Premium Suite",
+  "price": 11500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h14-r3",
+  "hotelId": "h14",
+  "type": "Royal Suite",
+  "price": 18700,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h15-r1",
+  "hotelId": "h15",
+  "type": "Deluxe Room",
+  "price": 4900,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h15-r2",
+  "hotelId": "h15",
+  "type": "Premium Suite",
+  "price": 7850,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h15-r3",
+  "hotelId": "h15",
+  "type": "Royal Suite",
+  "price": 12750,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h16-r1",
+  "hotelId": "h16",
+  "type": "Deluxe Room",
+  "price": 3900,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h16-r2",
+  "hotelId": "h16",
+  "type": "Premium Suite",
+  "price": 6250,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h16-r3",
+  "hotelId": "h16",
+  "type": "Royal Suite",
+  "price": 10150,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h17-r1",
+  "hotelId": "h17",
+  "type": "Deluxe Room",
+  "price": 4500,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h17-r2",
+  "hotelId": "h17",
+  "type": "Premium Suite",
+  "price": 7200,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h17-r3",
+  "hotelId": "h17",
+  "type": "Royal Suite",
+  "price": 11700,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h18-r1",
+  "hotelId": "h18",
+  "type": "Deluxe Room",
+  "price": 3600,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h18-r2",
+  "hotelId": "h18",
+  "type": "Premium Suite",
+  "price": 5750,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h18-r3",
+  "hotelId": "h18",
+  "type": "Royal Suite",
+  "price": 9350,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ },
+ {
+  "id": "h19-r1",
+  "hotelId": "h19",
+  "type": "Deluxe Room",
+  "price": 2800,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room1.svg"
+ },
+ {
+  "id": "h19-r2",
+  "hotelId": "h19",
+  "type": "Premium Suite",
+  "price": 4500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room2.svg"
+ },
+ {
+  "id": "h19-r3",
+  "hotelId": "h19",
+  "type": "Royal Suite",
+  "price": 7300,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/room3.svg"
+ }
+]

@@ -1,0 +1,216 @@
+{
+ "users": [
+  {
+   "id": "u1",
+   "name": "Rishabh Shah",
+   "email": "ceo@staysmart.in",
+   "password": "Admin@123",
+   "phone": "+91 98250 00001",
+   "role": "super_admin",
+   "city": "Ahmedabad",
+   "wishlist": [],
+   "blocked": false,
+   "points": 0
+  },
+  {
+   "id": "u2",
+   "name": "Tanisha Mistry",
+   "email": "tanisha@staysmart.in",
+   "password": "Admin@123",
+   "phone": "+91 98250 00002",
+   "role": "hotel_admin",
+   "hotelId": "h1",
+   "city": "Mumbai",
+   "wishlist": [],
+   "blocked": false,
+   "points": 0
+  },
+  {
+   "id": "u4",
+   "name": "Manoj Joshi",
+   "email": "manoj@staysmart.in",
+   "password": "Admin@123",
+   "phone": "+91 98250 00004",
+   "role": "hotel_admin",
+   "hotelId": "h3",
+   "city": "Jaipur",
+   "wishlist": [],
+   "blocked": false,
+   "points": 0
+  },
+  {
+   "id": "u5",
+   "name": "Savio D'Souza",
+   "email": "savio@staysmart.in",
+   "password": "Admin@123",
+   "phone": "+91 98250 00005",
+   "role": "hotel_admin",
+   "hotelId": "h5",
+   "city": "Goa",
+   "wishlist": [],
+   "blocked": false,
+   "points": 0
+  },
+  {
+   "id": "u3",
+   "name": "Aarav Patel",
+   "email": "guest@staysmart.in",
+   "password": "Guest@123",
+   "phone": "+91 98250 00003",
+   "role": "customer",
+   "city": "Ahmedabad",
+   "wishlist": [
+    "h3",
+    "h5"
+   ],
+   "points": 1200,
+   "blocked": false
+  },
+  {
+   "id": "c0",
+   "name": "Priya Sharma",
+   "email": "priya@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00000",
+   "role": "customer",
+   "city": "Delhi",
+   "wishlist": [],
+   "points": 0,
+   "blocked": false
+  },
+  {
+   "id": "c1",
+   "name": "Rohan Mehta",
+   "email": "rohan@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00001",
+   "role": "customer",
+   "city": "Mumbai",
+   "wishlist": [],
+   "points": 100,
+   "blocked": false
+  },
+  {
+   "id": "c2",
+   "name": "Ananya Iyer",
+   "email": "ananya@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00002",
+   "role": "customer",
+   "city": "Chennai",
+   "wishlist": [],
+   "points": 200,
+   "blocked": false
+  },
+  {
+   "id": "c3",
+   "name": "Vikram Singh",
+   "email": "vikram@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00003",
+   "role": "customer",
+   "city": "Jaipur",
+   "wishlist": [],
+   "points": 300,
+   "blocked": false
+  },
+  {
+   "id": "c4",
+   "name": "Neha Reddy",
+   "email": "neha@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00004",
+   "role": "customer",
+   "city": "Hyderabad",
+   "wishlist": [],
+   "points": 400,
+   "blocked": false
+  },
+  {
+   "id": "c5",
+   "name": "Karan Desai",
+   "email": "karan@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00005",
+   "role": "customer",
+   "city": "Ahmedabad",
+   "wishlist": [],
+   "points": 500,
+   "blocked": false
+  },
+  {
+   "id": "c6",
+   "name": "Sneha Nair",
+   "email": "sneha@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00006",
+   "role": "customer",
+   "city": "Kochi",
+   "wishlist": [],
+   "points": 600,
+   "blocked": false
+  },
+  {
+   "id": "c7",
+   "name": "Arjun Kapoor",
+   "email": "arjun@example.in",
+   "password": "Guest@123",
+   "phone": "+91 90000 00007",
+   "role": "customer",
+   "city": "Pune",
+   "wishlist": [],
+   "points": 700,
+   "blocked": false
+  }
+ ],
+ "staff": [
+  {
+   "id": "s1",
+   "hotelId": "h1",
+   "name": "Kabir Anand",
+   "role": "General Manager",
+   "phone": "+91 98111 00000",
+   "shift": "Day"
+  },
+  {
+   "id": "s2",
+   "hotelId": "h1",
+   "name": "Pooja Verma",
+   "role": "Front Desk Lead",
+   "phone": "+91 98111 01111",
+   "shift": "Morning"
+  },
+  {
+   "id": "s3",
+   "hotelId": "h1",
+   "name": "Imran Sheikh",
+   "role": "Head Chef",
+   "phone": "+91 98111 02222",
+   "shift": "Day"
+  },
+  {
+   "id": "s4",
+   "hotelId": "h1",
+   "name": "Lata Pillai",
+   "role": "Housekeeping Head",
+   "phone": "+91 98111 03333",
+   "shift": "Morning"
+  },
+  {
+   "id": "s5",
+   "hotelId": "h1",
+   "name": "Dev Malhotra",
+   "role": "Concierge",
+   "phone": "+91 98111 04444",
+   "shift": "Evening"
+  },
+  {
+   "id": "s6",
+   "hotelId": "h1",
+   "name": "Nisha Rao",
+   "role": "Revenue Manager",
+   "phone": "+91 98111 05555",
+   "shift": "Day"
+  }
+ ]
+}
