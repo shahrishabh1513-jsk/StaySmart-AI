@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Style guide · The StaySmart AI</title>
+<meta name="description" content="The StaySmart AI: smart stays, smarter experiences across India.">
+<link rel="icon" href="../assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/config.js"></script>
+</head>
+<body data-page="d-style" data-realm="customer">
+<div data-include="header"></div>
+<main id="main"><section class="wrap page doc"><p class="crumbs"><span class="promo">Phase 1 · 11/12/2026</span></p><h1 class="h1">Style guide</h1><p class="sub">Colour palette, typography and core components for The StaySmart AI. Every value below is a CSS variable in <code>assets/css/variables.css</code>, so the whole site can be re-themed in one file.</p>
+<h2>1. Brand and logo</h2><div class="cols3"><div class="panel center" style="background:var(--cream)"><img src="../assets/logos/logo.png" alt="" style="height:70px"><p class="muted mt">On Cream (default)</p></div><div class="panel center"><img src="../assets/logos/logo.png" alt="" style="height:70px"><p class="muted mt">On White</p></div><div class="panel"><b>Usage</b><p class="muted">Minimum height 36px. Keep clear space equal to the height of the "S". Never stretch, recolour or place on busy photos (use the cream badge).</p></div></div>
+<h2>2. Colour palette</h2><p class="sub">Inspired by the logo: deep teal and cream, with gold as the single warm accent.</p><div class="swgrid"><div class="swc"><i style="background:#FDF9EC;border-bottom:1px solid #e6e2d0"></i><div><b>Cream</b><code>#FDF9EC · var(--cream)</code><br><span class="muted">Page background, warm and easy on the eyes</span></div></div><div class="swc"><i style="background:#FFFFFF;border-bottom:1px solid #e6e2d0"></i><div><b>Paper</b><code>#FFFFFF · var(--paper)</code><br><span class="muted">Cards, forms, modals</span></div></div><div class="swc"><i style="background:#0F4C4A;"></i><div><b>Ink</b><code>#0F4C4A · var(--ink)</code><br><span class="muted">Headings, primary dark, footer bar</span></div></div><div class="swc"><i style="background:#14948C;"></i><div><b>Teal</b><code>#14948C · var(--teal)</code><br><span class="muted">Primary buttons, links, active states</span></div></div><div class="swc"><i style="background:#1FB5AA;"></i><div><b>Teal light</b><code>#1FB5AA · var(--teal2)</code><br><span class="muted">Gradients, highlights, loader</span></div></div><div class="swc"><i style="background:#E3F2EF;"></i><div><b>Mist</b><code>#E3F2EF · var(--mist)</code><br><span class="muted">Soft backgrounds, chips, table headers</span></div></div><div class="swc"><i style="background:#E0A84B;"></i><div><b>Gold</b><code>#E0A84B · var(--gold)</code><br><span class="muted">Promo tags, premium accent</span></div></div><div class="swc"><i style="background:#0B9B5E;"></i><div><b>Success</b><code>#0B9B5E · var(--ok)</code><br><span class="muted">Paid, confirmed</span></div></div><div class="swc"><i style="background:#C24A3A;"></i><div><b>Danger</b><code>#C24A3A · var(--red)</code><br><span class="muted">Errors, cancelled</span></div></div><div class="swc"><i style="background:#23403F;"></i><div><b>Text</b><code>#23403F · var(--text)</code><br><span class="muted">Body copy</span></div></div><div class="swc"><i style="background:#6B7F7D;"></i><div><b>Muted</b><code>#6B7F7D · var(--muted)</code><br><span class="muted">Secondary text</span></div></div><div class="swc"><i style="background:#E6E2D0;"></i><div><b>Line</b><code>#E6E2D0 · var(--line)</code><br><span class="muted">Borders and dividers</span></div></div></div>
+<h3 class="serif" style="font-size:24px;margin:22px 0 10px">Accessibility check (WCAG contrast)</h3><div class="tw"><table><thead><tr><th>Pair</th><th>Contrast</th><th>Rating</th></tr></thead><tbody><tr><td><span style="background:#FDF9EC;color:#0F4C4A;padding:4px 12px;border-radius:8px;font-weight:700">Ink on Cream</span></td><td>9.3 : 1</td><td>AAA</td></tr><tr><td><span style="background:#FDF9EC;color:#23403F;padding:4px 12px;border-radius:8px;font-weight:700">Text on Cream</span></td><td>10.6 : 1</td><td>AAA</td></tr><tr><td><span style="background:#14948C;color:#FFFFFF;padding:4px 12px;border-radius:8px;font-weight:700">White on Teal</span></td><td>3.7 : 1</td><td>AA large text</td></tr><tr><td><span style="background:#FDF9EC;color:#6B7F7D;padding:4px 12px;border-radius:8px;font-weight:700">Muted on Cream</span></td><td>4.0 : 1</td><td>AA large text</td></tr><tr><td><span style="background:#E3F2EF;color:#0F4C4A;padding:4px 12px;border-radius:8px;font-weight:700">Ink on Mist</span></td><td>8.5 : 1</td><td>AAA</td></tr><tr><td><span style="background:#E0A84B;color:#0F4C4A;padding:4px 12px;border-radius:8px;font-weight:700">Ink on Gold</span></td><td>4.6 : 1</td><td>AA</td></tr></tbody></table></div>
+<h2>3. Typography</h2><div class="cols2"><div class="panel"><p class="muted">Headings · DM Serif Display 400</p><p class="serif" style="font-size:54px;line-height:1.05">Aa Stay Smart</p><p class="serif" style="font-size:22px">ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 ₹</p></div><div class="panel"><p class="muted">Body and UI · Plus Jakarta Sans 400 / 500 / 600 / 700 / 800</p><p style="font-size:54px;line-height:1.05;font-weight:700;color:var(--ink)">Aa Stay Smart</p><p><span style="font-weight:400">Regular 400</span> · <span style="font-weight:500">Medium 500</span> · <span style="font-weight:600">Semibold 600</span> · <span style="font-weight:700">Bold 700</span> · <span style="font-weight:800">Extra 800</span></p></div></div>
+<div class="tw mt"><table><thead><tr><th>Role</th><th>Font</th><th>Size</th><th>Specimen</th></tr></thead><tbody>
+<tr><td>Display / H1</td><td>DM Serif Display</td><td>clamp 30 to 72px</td><td><span class="serif" style="font-size:34px">Find your stay</span></td></tr>
+<tr><td>H2</td><td>DM Serif Display</td><td>28 to 42px</td><td><span class="serif" style="font-size:28px">Popular destinations</span></td></tr>
+<tr><td>H3 / card title</td><td>DM Serif Display</td><td>20 to 24px</td><td><span class="serif" style="font-size:21px">Rambagh Palace</span></td></tr>
+<tr><td>Body</td><td>Plus Jakarta Sans 400</td><td>15px / 1.6</td><td>Hand-picked hotels with clear GST pricing.</td></tr>
+<tr><td>Label / small</td><td>Plus Jakarta Sans 700</td><td>11 to 13px</td><td><b style="font-size:12px">CHECK-IN</b></td></tr>
+<tr><td>Button</td><td>Plus Jakarta Sans 700</td><td>14px</td><td><button class="btn sm">Book now</button></td></tr></tbody></table></div>
+<h2>4. Components</h2><div class="cols2"><div class="panel"><h3>Buttons</h3><div class="flex"><button class="btn">Primary</button><button class="btn ghost">Ghost</button><button class="btn gold">Gold</button><button class="btn" disabled>Disabled</button><button class="btn sm">Small</button></div><h3 style="margin-top:18px">Badges</h3><div class="flex"><span class="badge ok">confirmed</span><span class="badge warn">pending</span><span class="badge bad">cancelled</span><span class="badge">neutral</span><span class="promo">promo</span><span class="rate">★ 4.8</span></div><h3 style="margin-top:18px">Tabs</h3><div class="tabs"><button class="on">Upcoming</button><button>Past</button><button>Cancelled</button></div></div>
+<div class="panel"><h3>Form controls</h3><div class="form"><label>Text input<input placeholder="Hotel, city or area"></label><div class="row2"><label>Select<select><option>Jaipur</option></select></label><label>Date<input type="date"></label></div><label>Textarea<textarea placeholder="Special request"></textarea></label><div class="flex"><label class="sw"><input type="checkbox" checked><span></span></label> Switch <label class="chip"><input type="radio" checked><span>📲 UPI</span></label></div></div></div></div>
+<div class="grid mt"><article class="card"><div class="cover"><img src="../assets/images/hotels/rambagh-palace/cover.svg" alt=""><span class="cat">Heritage</span></div><div class="cb"><div class="row"><h3>Hotel card</h3><span class="rate">★ 4.9</span></div><p class="loc">📍 Area, City</p><div class="tags"><i>Free WiFi</i><i>Pool</i></div><div class="row end"><div><small>from</small> <b>₹30,000</b><small>/night</small></div><a class="btn sm" href="#">View stay</a></div></div></article>
+<div class="panel"><h3>Alerts and feedback</h3><div class="toast" style="display:inline-block;position:static;animation:none">🔔 New booking confirmed</div><div class="toast err" style="display:inline-block;margin-top:10px;position:static;animation:none">Enter a valid UPI ID</div><p class="muted mt">Toasts appear for 4 seconds, errors in red, success in ink.</p></div>
+<div class="panel"><h3>Design tokens</h3><dl class="kv"><dt>Radius</dt><dd>18px cards, 12px inputs, 99px pills</dd><dt>Shadow</dt><dd>0 10px 30px -12px teal 25%</dd><dt>Spacing</dt><dd>4 · 8 · 12 · 16 · 24 · 32 · 48</dd><dt>Breakpoint</dt><dd>900px (mobile / desktop)</dd><dt>Motion</dt><dd>0.2 to 0.35s ease, Ken Burns 9s</dd><dt>Container</dt><dd>1180px max width</dd></dl></div></div>
+<h2>5. Imagery and icons</h2><p class="sub">Hotel covers 1000×640, room photos 900×600, amenities 160×160 squares with rounded corners. Emoji are used as friendly icons so no icon font is needed.</p><div class="amgrid" style="max-width:520px"><div class="amt"><img src="../assets/images/amenities/spa.svg" alt=""><span>Spa</span></div><div class="amt"><img src="../assets/images/amenities/infinity-pool.svg" alt=""><span>Infinity Pool</span></div><div class="amt"><img src="../assets/images/amenities/free-wifi.svg" alt=""><span>Free WiFi</span></div></div></section></main>
+<div data-include="footer"></div>
+<script src="../assets/js/embedded.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/validation.js"></script>
+<script src="../assets/js/notifications.js"></script>
+<script src="../assets/js/auth.js"></script>
+<script src="../assets/js/navigation.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script src="../assets/js/chatbot.js"></script>
+<script src="../assets/js/wishlist.js"></script>
+<script src="../assets/js/recommendations.js"></script>
+<script src="../assets/js/reviews.js"></script>
+<script src="../assets/js/hotel-search.js"></script>
+<script src="../assets/js/hotel-details.js"></script>
+<script src="../assets/js/booking.js"></script>
+<script src="../assets/js/payment.js"></script>
+<script src="../assets/js/customer.js"></script>
+<script src="../assets/js/hotel-admin.js"></script>
+<script src="../assets/js/forecasting.js"></script>
+<script src="../assets/js/super-admin.js"></script>
+</body>
+</html>

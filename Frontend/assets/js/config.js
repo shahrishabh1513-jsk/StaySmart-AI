@@ -5,7 +5,8 @@
     APP: 'The StaySmart AI', CEO: 'Rishabh Shah', MANAGEMENT: 'Tanisha Mistry', DEV: 'RT1504',
     GITHUB: 'https://github.com/RT1504', PROJECT: 'https://github.com/RT1504/staysmart-ai',   // <- edit your links
     USE_BACKEND: false, API_URL: 'http://localhost:5000/api',                                    // front-end runs on a built-in demo database
-    LOADER_MS: 850, FIRST_LOADER_MS: 1900, GST: { limit: 7500, low: 12, high: 18 }
+    IMG_BASE: '',   // optional: folder or CDN that holds hotels/, rooms/, amenities/ ... (leave empty to use assets/images/)
+    LOADER_MS: 850, FIRST_LOADER_MS: 1900, GST: { limit: 7500, low: 5, high: 18 }
   };
   const R = SS_ROOT, d = document.documentElement; d.classList.add('loading');
   const l = document.createElement('div'); l.id = 'ss-loader'; l.setAttribute('role', 'status'); l.setAttribute('aria-label', 'Loading');

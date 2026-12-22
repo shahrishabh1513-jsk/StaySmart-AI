@@ -1,7 +1,7 @@
 /* Demo data layer: a localStorage "database" seeded from /data/*.json. Same method names a real REST backend would expose.
    To connect the Node backend later, replace the bodies here with fetch(SS_CONFIG.API_URL + ...). */
 (function () {
-  const KEY = 'ss_db_v2'; let db = null; const save = () => localStorage.setItem(KEY, JSON.stringify(db));
+  const KEY = 'ss_db_v4'; let db = null, myVer = null; const save = () => { localStorage.setItem(KEY, JSON.stringify(db)); localStorage.setItem(KEY + '_ver', (myVer = Date.now() + '-' + Math.random())); };
   const uid = p => p + Math.random().toString(36).slice(2, 8);
   const add = (d, n) => { const x = new Date(d); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
   const nights = (a, b) => Math.round((new Date(b) - new Date(a)) / 864e5);
@@ -18,28 +18,40 @@
   const overlap = (b, ci, co) => b.status !== 'cancelled' && b.checkIn < co && b.checkOut > ci;
   const left = (room, ci, co) => room.units - db.bookings.filter(b => b.roomId === room.id && overlap(b, ci, co)).reduce((s, b) => s + b.rooms, 0);
   const invNo = () => `SSA-${new Date().getFullYear()}-${1001 + db.bookings.length}`;
-  const safe = u => { const { password, ...r } = u; return r; };
+  const push = n => { db.notifs.push({ id: uid('n'), role: 'all', at: today(), ts: Date.now(), ...n }); if (db.notifs.length > 250) db.notifs.shift(); };
+const bump = k => { db.ai[k]++; if (!bump.t) bump.t = setTimeout(() => { bump.t = 0; if (localStorage.getItem(KEY + '_ver') === myVer) localStorage.setItem(KEY, JSON.stringify(db)); }, 3000); };
+const safe = u => { const { password, ...r } = u; return r; };
   const live = hid => db.bookings.filter(b => b.hotelId === hid && b.status !== 'cancelled');
   const unitsOf = hid => db.rooms.filter(r => r.hotelId === hid).reduce((s, r) => s + r.units, 0) || 1;
 
   const API = window.API = {
-    quote, left,
+    quote, left, KEY,
     async init() {
-      if (db) return; const raw = localStorage.getItem(KEY); if (raw) { db = JSON.parse(raw); return; }
+      if (db) return; const raw = localStorage.getItem(KEY); if (raw) { db = JSON.parse(raw); myVer = localStorage.getItem(KEY + '_ver'); API.roll(); API.tick(); return; }
       const [hh, rr, uu, bb] = await Promise.all(['hotels', 'rooms', 'users', 'bookings'].map(SS.loadJSON));
-      db = { hotels: hh.hotels, destinations: hh.destinations, facilities: hh.facilities, rooms: rr, users: uu.users, staff: uu.staff, reviews: bb.reviews, bookings: [], notifs: [], chatLog: [], ai: { recs: 0, forecasts: 0 }, settings: { gst: { limit: 7500, low: 12, high: 18 }, commission: 10, cancelHours: 24, maintenance: false, supportEmail: 'support@staysmart.in', ai: { recommendations: true, forecasting: true, chatbot: true } } };
+      db = { hotels: hh.hotels, destinations: hh.destinations, facilities: hh.facilities, rooms: rr, users: uu.users, staff: uu.staff, reviews: bb.reviews, bookings: [], notifs: [], chatLog: [], ai: { recs: 0, forecasts: 0 }, seededOn: today(), settings: { gst: { limit: 7500, low: 5, high: 18 }, commission: 10, cancelHours: 24, maintenance: false, supportEmail: 'support@staysmart.in', ai: { recommendations: true, forecasting: true, chatbot: true } } };
       const t = today(); let n = 0;
       bb.bookings.forEach(s => {
         const room = db.rooms.find(r => r.id === s.r), u = db.users.find(x => x.id === s.u), ci = add(t, s.o), co = add(ci, s.n), q = quote(room, ci, co, s.k), past = co <= t, txn = 'TXN' + (100000000 + n * 7919);
-        db.bookings.push({ id: 'b' + (++n), invoiceNo: `SSA-2026-${1000 + n}`, userId: u.id, guest: { name: u.name, email: u.email, phone: u.phone }, hotelId: s.h, roomId: s.r, roomType: room.type, checkIn: ci, checkOut: co, rooms: s.k, guests: 2, request: '', ...q, status: s.x ? 'cancelled' : past ? 'completed' : 'confirmed', paymentStatus: s.x ? 'refund_initiated' : 'paid', paymentMethod: ['upi', 'card', 'netbanking', 'wallet'][n % 4], txnId: txn, createdAt: add(ci, -9) });
+        db.bookings.push({ id: 'b' + (++n), invoiceNo: `SSA-2026-${1000 + n}`, userId: u.id, guest: { name: u.name, email: u.email, phone: u.phone }, hotelId: s.h, roomId: s.r, roomType: room.type, checkIn: ci, checkOut: co, rooms: s.k, guests: 2, request: '', ...q, seed: true, status: s.x ? 'cancelled' : past ? 'completed' : 'confirmed', paymentStatus: s.x ? 'refund_initiated' : 'paid', paymentMethod: ['upi', 'card', 'netbanking', 'wallet'][n % 4], txnId: txn, createdAt: add(ci, -9) });
       });
-      db.notifs = [{ id: 'n1', role: 'all', text: 'Welcome to The StaySmart AI 🎉', at: t }, { id: 'n2', role: 'customer', text: 'Use the AI Concierge to plan your next trip', at: t }, { id: 'n3', role: 'hotel_admin', text: 'Forecast shows high weekend demand. Review pricing.', at: t }, { id: 'n4', role: 'super_admin', text: '3 hotels are waiting for approval', at: t }];
+      const T = Date.now(); db.notifs = [{ id: 'n1', role: 'all', text: 'Welcome to The StaySmart AI 🎉', at: t, ts: T }, { id: 'n2', role: 'customer', text: 'Use the AI Concierge to plan your next trip', at: t, ts: T }, { id: 'n3', role: 'hotel_admin', text: 'Forecast shows high weekend demand. Review pricing.', at: t, ts: T }, { id: 'n4', role: 'super_admin', text: '3 hotels are waiting for approval', at: t, ts: T }];
       save();
     },
-    reset() { localStorage.removeItem(KEY); localStorage.removeItem('ss_user'); db = null; },
+    sync() { const v = localStorage.getItem(KEY + '_ver'); if (v && v !== myVer) { db = JSON.parse(localStorage.getItem(KEY)); myVer = v; return true; } return false; },
+    roll() { const t = today(), d = nights(db.seededOn || t, t); if (d > 0) { db.bookings.forEach(b => { if (b.seed) { b.checkIn = add(b.checkIn, d); b.checkOut = add(b.checkOut, d); b.createdAt = add(b.createdAt, d); if (b.status === 'completed' && b.checkOut > t) b.status = 'confirmed'; } }); db.seededOn = t; save(); } },
+    tick() {
+      let ch = false; const t = today(), now = Date.now();
+      db.bookings.forEach(b => {
+        if (b.status === 'pending' && b.paymentStatus === 'unpaid' && b.createdTs && now - b.createdTs > 15 * 60000) { b.status = 'cancelled'; push({ role: 'customer', userId: b.userId, text: `Booking ${b.invoiceNo} expired because payment was not completed` }); ch = true; }
+        else if (['confirmed', 'checked_in'].includes(b.status) && b.checkOut <= t) { b.status = 'completed'; if (b.paymentStatus === 'pay_at_hotel') b.paymentStatus = 'paid'; ch = true; }
+      }); if (ch) save(); return ch;
+    },
+    async notify(n) { push(n); save(); },
+    reset() { localStorage.removeItem(KEY); localStorage.removeItem(KEY + '_ver'); ['customer', 'hotel_admin', 'super_admin'].forEach(r => localStorage.removeItem('ss_user_' + r)); db = null; },
     persist: save, db: () => db,
     /* ---- auth ---- */
-    async login(email, pw) { const u = db.users.find(x => x.email === String(email).toLowerCase()); if (!u || u.password !== pw) return err('Incorrect email or password'); if (u.blocked) return err('This account is blocked. Contact support.'); return safe(u); },
+    async login(email, pw, realm) { const u = db.users.find(x => x.email === String(email).toLowerCase()); if (!u || u.password !== pw) return err('Incorrect email or password'); if (u.blocked) return err('This account is blocked. Contact support.'); if (realm && u.role !== realm) { const w = { customer: 'Guest', hotel_admin: 'Hotel Partner', super_admin: 'Super Admin' }[u.role]; return err(`This account belongs to the ${w} portal. Please use the ${w} login.`); } return safe(u); },
     async register(b) { const e = b.email.toLowerCase(); if (db.users.some(u => u.email === e)) return err('This email is already registered'); const u = { id: uid('u'), name: b.name, email: e, phone: b.phone || '', password: b.password, role: 'customer', city: b.city || '', wishlist: [], blocked: false, points: 100 }; db.users.push(u); save(); return safe(u); },
     async resetPassword(email, pw) { const u = db.users.find(x => x.email === email.toLowerCase()); if (!u) return err('No account found with this email'); u.password = pw; save(); return true; },
     async hasUser(email) { return db.users.some(x => x.email === email.toLowerCase()); },
@@ -66,30 +78,30 @@
       const room = db.rooms.find(r => r.id === b.roomId); if (!room) return err('Room not found'); const rooms = Math.min(4, Math.max(1, +b.rooms || 1)), guests = Math.max(1, +b.guests || 1);
       if (b.checkIn < today()) return err('Check-in cannot be in the past'); if (b.checkOut <= b.checkIn) return err('Check-out must be after check-in');
       if (guests > room.capacity * rooms) return err(`This room fits ${room.capacity} guests per room`); if (left(room, b.checkIn, b.checkOut) < rooms) return err('Not enough rooms available for these dates');
-      const bk = { id: uid('b'), invoiceNo: invNo(), userId: u.id, guest: { name: b.guestName || u.name, email: u.email, phone: b.phone || u.phone }, hotelId: room.hotelId, roomId: room.id, roomType: room.type, checkIn: b.checkIn, checkOut: b.checkOut, rooms, guests, request: b.request || '', ...quote(room, b.checkIn, b.checkOut, rooms), status: 'pending', paymentStatus: 'unpaid', createdAt: today() };
+      const bk = { id: uid('b'), invoiceNo: invNo(), userId: u.id, guest: { name: b.guestName || u.name, email: u.email, phone: b.phone || u.phone }, hotelId: room.hotelId, roomId: room.id, roomType: room.type, checkIn: b.checkIn, checkOut: b.checkOut, rooms, guests, request: b.request || '', ...quote(room, b.checkIn, b.checkOut, rooms), status: 'pending', paymentStatus: 'unpaid', createdAt: today(), createdTs: Date.now() };
       db.bookings.push(bk); save(); return bk;
     },
     async pay(id, method, d = {}) {
       const b = db.bookings.find(x => x.id === id); if (!b) return err('Booking not found'); if (b.paymentStatus === 'paid') return err('Already paid'); if (b.status === 'cancelled') return err('Booking is cancelled');
       if (method === 'upi' && !/^[\w.\-]{2,}@[\w]{2,}$/.test(d.upiId || '')) return err('Enter a valid UPI ID, e.g. name@okhdfc');
       if (method === 'card') { if (!/^\d{16}$/.test(String(d.cardNumber || '').replace(/\s/g, ''))) return err('Enter a valid 16-digit card number'); if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(d.expiry || '')) return err('Enter expiry as MM/YY'); if (!/^\d{3}$/.test(d.cvv || '')) return err('Enter a 3-digit CVV'); }
-      const online = method !== 'pay_at_hotel'; Object.assign(b, { status: 'confirmed', paymentStatus: online ? 'paid' : 'pay_at_hotel', paymentMethod: method, txnId: (online ? 'TXN' : 'PAH') + Date.now().toString().slice(-9) }); save(); return b;
+      const online = method !== 'pay_at_hotel'; Object.assign(b, { status: 'confirmed', paymentStatus: online ? 'paid' : 'pay_at_hotel', paymentMethod: method, txnId: (online ? 'TXN' : 'PAH') + Date.now().toString().slice(-9) }); const h = H(b.hotelId); push({ role: 'hotel_admin', hotelId: b.hotelId, text: `New booking ${b.invoiceNo}: ${b.roomType} ×${b.rooms} · ${SS.inr(b.total)} from ${b.guest.name}` }); push({ role: 'customer', userId: b.userId, text: `Booking ${b.invoiceNo} confirmed at ${h.name}` }); save(); return b;
     },
     async booking(id) { const b = db.bookings.find(x => x.id === id); if (!b) return err('Booking not found'); return { booking: b, hotel: H(b.hotelId) }; },
     async myBookings(uid_) { return db.bookings.filter(b => b.userId === uid_).slice().reverse().map(b => ({ ...b, hotelName: H(b.hotelId)?.name, city: H(b.hotelId)?.city, image: H(b.hotelId)?.image })); },
-    async cancel(id) { const b = db.bookings.find(x => x.id === id); if (['cancelled', 'completed', 'checked_in'].includes(b.status)) return err('This booking cannot be cancelled'); const refundable = b.paymentStatus === 'paid' && b.checkIn >= add(today(), 1); Object.assign(b, { status: 'cancelled', paymentStatus: refundable ? 'refund_initiated' : b.paymentStatus }); save(); return b; },
+    async cancel(id) { const b = db.bookings.find(x => x.id === id); if (['cancelled', 'completed', 'checked_in'].includes(b.status)) return err('This booking cannot be cancelled'); const refundable = b.paymentStatus === 'paid' && b.checkIn >= add(today(), 1); Object.assign(b, { status: 'cancelled', paymentStatus: refundable ? 'refund_initiated' : b.paymentStatus }); push({ role: 'hotel_admin', hotelId: b.hotelId, text: `Booking ${b.invoiceNo} was cancelled by the guest` }); save(); return b; },
     /* ---- wishlist & reviews ---- */
     async toggleWish(uid_, hid) { const u = db.users.find(x => x.id === uid_), i = u.wishlist.indexOf(hid); i < 0 ? u.wishlist.push(hid) : u.wishlist.splice(i, 1); save(); return { wishlist: u.wishlist, added: i < 0 }; },
-    async addReview(u, hid, rating, comment) { if (!db.bookings.some(b => b.userId === u.id && b.hotelId === hid && b.status !== 'cancelled')) return err('Only guests who booked this hotel can review it'); const h = H(hid), n = db.reviews.filter(r => r.hotelId === hid).length; db.reviews.push({ id: uid('rv'), hotelId: hid, userId: u.id, name: u.name, rating, comment, createdAt: today() }); h.rating = Math.round(((h.rating * n + rating) / (n + 1)) * 10) / 10; h.reviewCount++; save(); return true; },
+    async addReview(u, hid, rating, comment) { if (!db.bookings.some(b => b.userId === u.id && b.hotelId === hid && b.status !== 'cancelled')) return err('Only guests who booked this hotel can review it'); const h = H(hid), n = db.reviews.filter(r => r.hotelId === hid).length; db.reviews.push({ id: uid('rv'), hotelId: hid, userId: u.id, name: u.name, rating, comment, createdAt: today() }); h.rating = Math.round(((h.rating * n + rating) / (n + 1)) * 10) / 10; h.reviewCount++; push({ role: 'hotel_admin', hotelId: hid, text: `${u.name} left a ${rating}★ review` }); save(); return true; },
     async myReviews(uid_) { return db.reviews.filter(r => r.userId === uid_).map(r => ({ ...r, hotelName: H(r.hotelId)?.name })); },
     /* ---- AI ---- */
     async recommendations(u) {
-      if (!db.settings.ai.recommendations) return []; db.ai.recs++; const wl = u?.wishlist || [], mine = u ? db.bookings.filter(b => b.userId === u.id).map(b => b.hotelId) : [];
+      if (!db.settings.ai.recommendations) return []; bump('recs'); const wl = u?.wishlist || [], mine = u ? db.bookings.filter(b => b.userId === u.id).map(b => b.hotelId) : [];
       const known = [...new Set([...wl, ...mine])].map(H).filter(Boolean), cities = new Set(known.map(h => h.city)), cats = new Set(known.map(h => h.category));
       return (await API.hotels()).map(h => { let s = h.rating * 2, why = 'Top rated across India'; if (cats.has(h.category)) { s += 2; why = `Matches your love for ${h.category.toLowerCase()} stays`; } if (cities.has(h.city)) { s += 3; why = `Because you like ${h.city}`; } return { ...h, score: s, why }; }).filter(h => !mine.includes(h.id)).sort((a, b) => b.score - a.score).slice(0, 6);
     },
     async forecast(hid, days = 14) {
-      db.ai.forecasts++; const units = unitsOf(hid), bks = live(hid), occ = d => bks.filter(b => b.checkIn <= d && b.checkOut > d).reduce((s, b) => s + b.rooms, 0) / units;
+      bump('forecasts'); const units = unitsOf(hid), bks = live(hid), occ = d => bks.filter(b => b.checkIn <= d && b.checkOut > d).reduce((s, b) => s + b.rooms, 0) / units;
       let past = 0; for (let i = 1; i <= 30; i++) past += occ(add(today(), -i)); past /= 30; const seas = m => [1.1, 1.1, .9, .75, .7, .65, .7, .75, .85, 1, 1.15, 1.25][m], out = [];
       for (let i = 0; i < days; i++) { const d = add(today(), i), dt = new Date(d), wk = [0, 5, 6].includes(dt.getUTCDay()) ? 1.15 : .95, on = occ(d), f = Math.min(1, Math.max(on, past * seas(dt.getUTCMonth()) * wk)); out.push({ date: d, onBooks: Math.round(on * 100), forecast: Math.round(f * 100) }); }
       const avg = Math.round(out.reduce((s, x) => s + x.forecast, 0) / days), peak = out.reduce((a, b) => (b.forecast > a.forecast ? b : a));
@@ -112,10 +124,10 @@
       return { hotel: h, stats: { revenue: lv.reduce((s, b) => s + b.total, 0), bookings: lv.length, pending: all.filter(b => b.status === 'pending').length, occupancy: Math.round(inHouse / unitsOf(hid) * 100), rating: h.rating, cancelled: all.length - lv.length }, recent: all.slice(-8).reverse() };
     },
     async hotelBookings(hid) { return db.bookings.filter(b => b.hotelId === hid).slice().reverse(); },
-    async setBookingStatus(id, status) { const b = db.bookings.find(x => x.id === id); b.status = status; if (status === 'completed' && b.paymentStatus === 'pay_at_hotel') b.paymentStatus = 'paid'; save(); return b; },
+    async setBookingStatus(id, status) { const b = db.bookings.find(x => x.id === id); b.status = status; if (status === 'completed' && b.paymentStatus === 'pay_at_hotel') b.paymentStatus = 'paid'; push({ role: 'customer', userId: b.userId, text: `Your booking ${b.invoiceNo} is now ${status.replace('_', ' ')}` }); save(); return b; },
     async updateHotel(hid, p) { Object.assign(H(hid), p); save(); return H(hid); },
     async hotelRooms(hid) { return db.rooms.filter(r => r.hotelId === hid); },
-    async addRoom(hid, r) { const room = { id: uid(hid + '-'), hotelId: hid, type: r.type, price: +r.price, capacity: +r.capacity || 2, units: +r.units || 1, active: true, amenities: r.amenities || ['Wi-Fi', 'AC', 'Smart TV'], image: 'assets/images/rooms/room' + (1 + Math.floor(Math.random() * 3)) + '.svg' }; db.rooms.push(room); save(); return room; },
+    async addRoom(hid, r) { const room = { id: uid(hid + '-'), hotelId: hid, type: r.type, price: +r.price, capacity: +r.capacity || 2, units: +r.units || 1, active: true, amenities: r.amenities || ['King/Twin Bed', 'Smart TV', 'Mini Bar'], image: r.image || 'assets/images/rooms/default-1.svg', gallery: r.gallery && r.gallery.length ? r.gallery : [r.image || 'assets/images/rooms/default-1.svg'] }; db.rooms.push(room); save(); return room; },
     async updateRoom(id, p) { Object.assign(db.rooms.find(r => r.id === id), p); save(); },
     async deleteRoom(id) { db.rooms = db.rooms.filter(r => r.id !== id); save(); },
     list: n => db[n], 
@@ -136,7 +148,7 @@
     /* ---- super admin ---- */
     async stats() { const lv = db.bookings.filter(b => b.status !== 'cancelled'), byCity = {}; lv.forEach(b => { const c = H(b.hotelId)?.city; byCity[c] = (byCity[c] || 0) + b.total; }); return { users: db.users.filter(u => u.role === 'customer').length, hotels: db.hotels.filter(h => h.status === 'approved').length, pending: db.hotels.filter(h => h.status === 'pending').length, bookings: lv.length, revenue: lv.reduce((s, b) => s + b.total, 0), byCity: Object.entries(byCity).sort((a, b) => b[1] - a[1]).slice(0, 8), recent: db.bookings.slice(-6).reverse().map(b => ({ ...b, hotelName: H(b.hotelId)?.name })) }; },
     async allHotels() { return db.hotels.map(price); },
-    async setHotelStatus(id, status) { H(id).status = status; save(); },
+    async setHotelStatus(id, status) { H(id).status = status; push({ role: 'hotel_admin', hotelId: id, text: `Your hotel is now ${status}` }); if (status === 'approved') push({ role: 'super_admin', text: `${H(id).name} is live on the platform` }); save(); },
     async users(role) { return db.users.filter(u => (role ? u.role === role : true)).map(safe); },
     async setBlocked(id, v) { db.users.find(u => u.id === id).blocked = v; save(); },
     async createHotelAdmin(b) { if (db.users.some(u => u.email === b.email.toLowerCase())) return err('Email already exists'); db.users.push({ id: uid('u'), name: b.name, email: b.email.toLowerCase(), phone: b.phone || '', password: b.password, role: 'hotel_admin', hotelId: b.hotelId, city: '', wishlist: [], blocked: false, points: 0 }); save(); },
@@ -147,7 +159,9 @@
     },
     async aiStats() { return { chats: db.chatLog.length, log: db.chatLog.slice(0, 8), recs: db.ai.recs, forecasts: db.ai.forecasts, settings: db.settings.ai }; },
     settings: () => db.settings, async saveSettings(s) { Object.assign(db.settings, s); save(); },
-    notifs: role => db.notifs.filter(n => n.role === 'all' || n.role === role).slice(-6).reverse(),
-    pushNotif(role, text) { db.notifs.push({ id: uid('n'), role, text, at: today() }); save(); }
+    notifs: u => { const r = u?.role || 'customer'; return db.notifs.filter(n => n.userId ? n.userId === u?.id : n.hotelId ? (r === 'hotel_admin' && u.hotelId === n.hotelId) : (n.role === 'all' || n.role === r)).slice(-10).reverse(); },
+    pushNotif(role, text) { push({ role, text }); save(); }
   };
+  /* always work on the freshest data: pull other tabs' changes in before any write */
+  ['register', 'resetPassword', 'updateProfile', 'changePassword', 'createBooking', 'pay', 'cancel', 'toggleWish', 'addReview', 'setBookingStatus', 'updateHotel', 'addRoom', 'updateRoom', 'deleteRoom', 'addItem', 'delItem', 'updItem', 'setPricing', 'setHotelStatus', 'setBlocked', 'createHotelAdmin', 'saveSettings', 'notify'].forEach(n => { const f = API[n]; API[n] = function (...x) { API.sync(); return f.apply(this, x); }; });
 })();

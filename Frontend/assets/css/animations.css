@@ -16,3 +16,16 @@ html.loading body{visibility:hidden}
 .checkw{width:92px;height:92px;margin:0 auto 14px}.checkw circle{fill:none;stroke:var(--ok);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:ldD .8s .1s forwards}.checkw path{fill:none;stroke:var(--ok);stroke-width:6;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:ldD .5s .7s forwards}@keyframes ldD{to{stroke-dashoffset:0}}
 .bar{transform-origin:bottom;animation:growY .8s both}@keyframes growY{from{transform:scaleY(0)}}
 @media(prefers-reduced-motion:reduce){.ld-line{stroke-dashoffset:0}.ld-logo{opacity:1;clip-path:none}}
+/* ===== image animation system ===== */
+.sl-wrap{position:relative;overflow:hidden;background:var(--mist)}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}.sl.on{opacity:1;z-index:1}
+.sl img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.02)}.sl.on img{animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.15) translate(-1.5%,-1%)}}
+@keyframes imgIn{from{opacity:0;transform:scale(1.14);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+.cover img,.room-img img,.dcard img,.amt img,.thumbs img{animation:imgIn 1s cubic-bezier(.2,.8,.2,1) backwards}
+.cover img,.room-img img,.dcard img{transition:transform .9s cubic-bezier(.2,.8,.2,1),opacity .7s}
+.card:hover .cover img:not(.alt),.dcard:hover img,.room:hover .room-img img:not(.alt){transform:scale(1.09)}
+.cover img.alt,.room-img img.alt{opacity:0;animation:none}.card:hover .cover img.alt,.room:hover .room-img img.alt{opacity:1;transform:scale(1.05)}
+.cover:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.28) 50%,transparent 60%);transform:translateX(-120%);transition:transform .9s;pointer-events:none}.card:hover .cover:after{transform:translateX(120%)}
+.float{animation:float 6s ease-in-out infinite}
+.rv img{will-change:transform}

@@ -18,7 +18,7 @@ SS.Pages['c-booking'] = async () => {
   V.bind(SS.$('#bf'), async d => { const b = await API.createBooking(u, { roomId: room.id, checkIn: ci, checkOut: co, ...d }); SS.go('customer/payment.html?b=' + b.id, 'Securing your room…'); });
 };
 SS.Pages['c-confirmation'] = async () => {
-  const { booking: b, hotel: h } = await API.booking(SS.q('b')); API.pushNotif(Auth.user().role, `Booking ${b.invoiceNo} confirmed at ${h.name}`);
+  const { booking: b, hotel: h } = await API.booking(SS.q('b'));
   SS.main().innerHTML = `<section class="wrap page">${SS.steps(4)}<div class="center rv"><svg class="checkw" viewBox="0 0 52 52"><circle pathLength="1" cx="26" cy="26" r="23"/><path pathLength="1" d="M14 27l8 8 16-17"/></svg><h1 class="h1" style="margin-bottom:6px">Booking confirmed!</h1><p class="muted">A confirmation has been sent to ${SS.esc(b.guest.email)}. Reference <b>${SS.esc(b.invoiceNo)}</b>.</p></div>
   <div class="noprint mt"><button class="btn" onclick="window.print()">🖨️ Print / Save as PDF</button><a class="btn ghost" href="${SS.url('customer/my-bookings.html')}">My bookings</a><a class="btn ghost" href="${SS.url('customer/hotels.html')}">Book another stay</a></div>${SS.invoice(b, h)}</section>`;
 };

@@ -32,7 +32,7 @@
    "password": "Admin@123",
    "phone": "+91 98250 00004",
    "role": "hotel_admin",
-   "hotelId": "h3",
+   "hotelId": "h5",
    "city": "Jaipur",
    "wishlist": [],
    "blocked": false,
@@ -45,7 +45,7 @@
    "password": "Admin@123",
    "phone": "+91 98250 00005",
    "role": "hotel_admin",
-   "hotelId": "h5",
+   "hotelId": "h10",
    "city": "Goa",
    "wishlist": [],
    "blocked": false,
@@ -60,8 +60,8 @@
    "role": "customer",
    "city": "Ahmedabad",
    "wishlist": [
-    "h3",
-    "h5"
+    "h5",
+    "h10"
    ],
    "points": 1200,
    "blocked": false

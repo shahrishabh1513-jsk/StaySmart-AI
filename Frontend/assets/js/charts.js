@@ -3,20 +3,20 @@ const Charts = window.Charts = {
   pal: ['#14948C', '#0F4C4A', '#E0A84B', '#c24a3a', '#7a9e9b', '#a3d5cf'],
   short: v => v >= 1e7 ? (v / 1e7).toFixed(1) + 'Cr' : v >= 1e5 ? (v / 1e5).toFixed(1) + 'L' : v >= 1e3 ? Math.round(v / 1e3) + 'k' : Math.round(v),
   legend: s => (s.length > 1 ? `<div class="legend">${s.map((x, i) => `<span><i style="background:${Charts.pal[i]}"></i>${SS.esc(x.name)}</span>`).join('')}</div>` : ''),
-  frame(labels, series, h, money) {
-    const W = Math.max(480, labels.length * 46), p = { l: 46, r: 10, t: 14, b: 30 }, max = Math.max(1, ...series.flatMap(s => s.data)) * 1.1, y = v => h - p.b - (v / max) * (h - p.t - p.b); let g = '';
+  frame(el, labels, series, h) {
+    const p = { l: 46, r: 10, t: 14, b: 30 }, W = Math.max(340, el.clientWidth || 600), max = Math.max(1, ...series.flatMap(s => s.data)) * 1.1, y = v => h - p.b - (v / max) * (h - p.t - p.b); let g = '';
     for (let i = 0; i <= 4; i++) { const v = max * i / 4; g += `<line x1="${p.l}" x2="${W - p.r}" y1="${y(v)}" y2="${y(v)}" class="gl"/><text x="${p.l - 6}" y="${y(v) + 4}" class="ax" text-anchor="end">${Charts.short(v)}</text>`; }
-    const bw = (W - p.l - p.r) / labels.length, lab = labels.map((l, i) => `<text x="${p.l + i * bw + bw / 2}" y="${h - 10}" class="ax" text-anchor="middle">${SS.esc(l)}</text>`).join(''); return { W, p, y, bw, g, lab };
+    const bw = (W - p.l - p.r) / labels.length, step = Math.max(1, Math.ceil(labels.length / Math.max(1, Math.floor((W - p.l - p.r) / 56)))), lab = labels.map((l, i) => i % step ? '' : `<text x="${p.l + i * bw + bw / 2}" y="${h - 10}" class="ax" text-anchor="middle">${SS.esc(l)}</text>`).join(''); return { W, p, y, bw, g, lab };
   },
   bar(el, labels, series, o = {}) {
-    const h = o.h || 230, f = Charts.frame(labels, series, h), gw = f.bw * .7 / series.length; let b = '';
+    const h = o.h || 230, f = Charts.frame(el, labels, series, h), gw = f.bw * .7 / series.length; let b = '';
     series.forEach((s, si) => s.data.forEach((v, i) => { b += `<rect class="bar" x="${f.p.l + i * f.bw + f.bw * .15 + si * gw}" y="${f.y(v)}" width="${gw - 2}" height="${h - f.p.b - f.y(v)}" rx="4" fill="${Charts.pal[si]}" style="animation-delay:${i * 40}ms"><title>${SS.esc(labels[i])}: ${o.money ? SS.inr(v) : v}</title></rect>`; }));
-    el.innerHTML = `<div class="chart-scroll"><svg viewBox="0 0 ${f.W} ${h}" style="min-width:${Math.min(f.W, 900)}px">${f.g}${b}${f.lab}</svg></div>${Charts.legend(series)}`;
+    el.innerHTML = `<div class="chart-scroll"><svg viewBox="0 0 ${f.W} ${h}">${f.g}${b}${f.lab}</svg></div>${Charts.legend(series)}`;
   },
   line(el, labels, series, o = {}) {
-    const h = o.h || 230, f = Charts.frame(labels, series, h); let b = '';
+    const h = o.h || 230, f = Charts.frame(el, labels, series, h); let b = '';
     series.forEach((s, si) => { const pts = s.data.map((v, i) => `${f.p.l + i * f.bw + f.bw / 2},${f.y(v)}`); const c = Charts.pal[si]; if (si === 0) b += `<polygon points="${f.p.l + f.bw / 2},${h - f.p.b} ${pts.join(' ')} ${f.p.l + (s.data.length - 1) * f.bw + f.bw / 2},${h - f.p.b}" fill="${c}" opacity=".12"/>`; b += `<polyline points="${pts.join(' ')}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>` + s.data.map((v, i) => `<circle cx="${f.p.l + i * f.bw + f.bw / 2}" cy="${f.y(v)}" r="4" fill="${c}"><title>${SS.esc(labels[i])}: ${o.money ? SS.inr(v) : v}</title></circle>`).join(''); });
-    el.innerHTML = `<div class="chart-scroll"><svg viewBox="0 0 ${f.W} ${h}" style="min-width:${Math.min(f.W, 900)}px">${f.g}${b}${f.lab}</svg></div>${Charts.legend(series)}`;
+    el.innerHTML = `<div class="chart-scroll"><svg viewBox="0 0 ${f.W} ${h}">${f.g}${b}${f.lab}</svg></div>${Charts.legend(series)}`;
   },
   donut(el, items, o = {}) {
     const tot = items.reduce((s, i) => s + i[1], 0) || 1, C = 2 * Math.PI * 56; let acc = 0;

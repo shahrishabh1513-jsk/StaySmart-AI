@@ -6,7 +6,7 @@ const Reviews = window.Reviews = {
   }
 };
 SS.Pages['c-reviews'] = async () => {
-  const u = Auth.user(), mine = await API.myReviews(u.id), done = new Set(mine.map(r => r.hotelId)), bk = (await API.myBookings(u.id)).filter(b => ['completed', 'checked_in', 'confirmed'].includes(b.status) && !done.has(b.hotelId)), seen = new Set(), todo = bk.filter(b => !seen.has(b.hotelId) && seen.add(b.hotelId));
+  const u = Auth.user(), mine = await API.myReviews(u.id), done = new Set(mine.map(r => r.hotelId)), bk = (await API.myBookings(u.id)).filter(b => ['completed', 'checked_in'].includes(b.status) && !done.has(b.hotelId)), seen = new Set(), todo = bk.filter(b => !seen.has(b.hotelId) && seen.add(b.hotelId));
   SS.$('#main').innerHTML = `<h1 class="h1">My reviews</h1><div class="panel mt"><h3>Waiting for your review</h3>${todo.map(b => `<div class="room"><div><b>${SS.esc(b.hotelName)}</b><p class="muted">${SS.esc(b.city)} · stayed ${SS.fmtD(b.checkIn)}</p></div><button class="btn sm" data-rv="${b.hotelId}|${SS.esc(b.hotelName)}">Write review</button></div>`).join('') || '<p class="muted">You have reviewed every stay. Thank you!</p>'}</div>
   <h3 style="margin:24px 0 12px;font-family:'DM Serif Display';font-size:24px;font-weight:400">Published reviews</h3>${mine.length ? `<div class="grid">${mine.map(r => `<div class="quote"><p>${SS.stars(r.rating)}</p><span style="color:var(--text)">${SS.esc(r.comment) || 'Great stay!'}</span><span>${SS.esc(r.hotelName)} · ${SS.fmtD(r.createdAt)}</span></div>`).join('')}</div>` : '<p class="muted">No reviews yet.</p>'}`;
   SS.$$('[data-rv]').forEach(b => (b.onclick = () => { const [id, n] = b.dataset.rv.split('|'); Reviews.modal(id, n); }));
