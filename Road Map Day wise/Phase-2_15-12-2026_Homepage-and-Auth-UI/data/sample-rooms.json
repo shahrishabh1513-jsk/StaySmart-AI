@@ -1,0 +1,1887 @@
+[
+ {
+  "id": "h1-r1",
+  "hotelId": "h1",
+  "type": "Deluxe Room",
+  "price": 22000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-taj-mahal-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-taj-mahal-palace/deluxe-room-1.svg",
+   "assets/images/rooms/the-taj-mahal-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h1-r2",
+  "hotelId": "h1",
+  "type": "Premium Suite",
+  "price": 35000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-taj-mahal-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-taj-mahal-palace/premium-suite-1.svg",
+   "assets/images/rooms/the-taj-mahal-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h1-r3",
+  "hotelId": "h1",
+  "type": "Royal Suite",
+  "price": 57000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-taj-mahal-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-taj-mahal-palace/royal-suite-1.svg",
+   "assets/images/rooms/the-taj-mahal-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h2-r1",
+  "hotelId": "h2",
+  "type": "Deluxe Room",
+  "price": 19000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-oberoi-mumbai/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-mumbai/deluxe-room-1.svg",
+   "assets/images/rooms/the-oberoi-mumbai/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h2-r2",
+  "hotelId": "h2",
+  "type": "Premium Suite",
+  "price": 30500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-oberoi-mumbai/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-mumbai/premium-suite-1.svg",
+   "assets/images/rooms/the-oberoi-mumbai/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h2-r3",
+  "hotelId": "h2",
+  "type": "Royal Suite",
+  "price": 49500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-oberoi-mumbai/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-mumbai/royal-suite-1.svg",
+   "assets/images/rooms/the-oberoi-mumbai/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h3-r1",
+  "hotelId": "h3",
+  "type": "Deluxe Room",
+  "price": 21000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-leela-palace-new-delhi/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-leela-palace-new-delhi/deluxe-room-1.svg",
+   "assets/images/rooms/the-leela-palace-new-delhi/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h3-r2",
+  "hotelId": "h3",
+  "type": "Premium Suite",
+  "price": 33500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-leela-palace-new-delhi/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-leela-palace-new-delhi/premium-suite-1.svg",
+   "assets/images/rooms/the-leela-palace-new-delhi/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h3-r3",
+  "hotelId": "h3",
+  "type": "Royal Suite",
+  "price": 54500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-leela-palace-new-delhi/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-leela-palace-new-delhi/royal-suite-1.svg",
+   "assets/images/rooms/the-leela-palace-new-delhi/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h4-r1",
+  "hotelId": "h4",
+  "type": "Deluxe Room",
+  "price": 18000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-imperial/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-imperial/deluxe-room-1.svg",
+   "assets/images/rooms/the-imperial/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h4-r2",
+  "hotelId": "h4",
+  "type": "Premium Suite",
+  "price": 29000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-imperial/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-imperial/premium-suite-1.svg",
+   "assets/images/rooms/the-imperial/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h4-r3",
+  "hotelId": "h4",
+  "type": "Royal Suite",
+  "price": 47000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-imperial/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-imperial/royal-suite-1.svg",
+   "assets/images/rooms/the-imperial/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h5-r1",
+  "hotelId": "h5",
+  "type": "Deluxe Room",
+  "price": 30000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/rambagh-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/rambagh-palace/deluxe-room-1.svg",
+   "assets/images/rooms/rambagh-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h5-r2",
+  "hotelId": "h5",
+  "type": "Premium Suite",
+  "price": 48000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/rambagh-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/rambagh-palace/premium-suite-1.svg",
+   "assets/images/rooms/rambagh-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h5-r3",
+  "hotelId": "h5",
+  "type": "Royal Suite",
+  "price": 78000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/rambagh-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/rambagh-palace/royal-suite-1.svg",
+   "assets/images/rooms/rambagh-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h6-r1",
+  "hotelId": "h6",
+  "type": "Deluxe Room",
+  "price": 40000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/taj-lake-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-lake-palace/deluxe-room-1.svg",
+   "assets/images/rooms/taj-lake-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h6-r2",
+  "hotelId": "h6",
+  "type": "Premium Suite",
+  "price": 64000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/taj-lake-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-lake-palace/premium-suite-1.svg",
+   "assets/images/rooms/taj-lake-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h6-r3",
+  "hotelId": "h6",
+  "type": "Royal Suite",
+  "price": 104000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/taj-lake-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-lake-palace/royal-suite-1.svg",
+   "assets/images/rooms/taj-lake-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h7-r1",
+  "hotelId": "h7",
+  "type": "Deluxe Room",
+  "price": 38000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-oberoi-udaivilas/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-udaivilas/deluxe-room-1.svg",
+   "assets/images/rooms/the-oberoi-udaivilas/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h7-r2",
+  "hotelId": "h7",
+  "type": "Premium Suite",
+  "price": 61000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-oberoi-udaivilas/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-udaivilas/premium-suite-1.svg",
+   "assets/images/rooms/the-oberoi-udaivilas/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h7-r3",
+  "hotelId": "h7",
+  "type": "Royal Suite",
+  "price": 99000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-oberoi-udaivilas/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-udaivilas/royal-suite-1.svg",
+   "assets/images/rooms/the-oberoi-udaivilas/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h8-r1",
+  "hotelId": "h8",
+  "type": "Deluxe Room",
+  "price": 42000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/umaid-bhawan-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/umaid-bhawan-palace/deluxe-room-1.svg",
+   "assets/images/rooms/umaid-bhawan-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h8-r2",
+  "hotelId": "h8",
+  "type": "Premium Suite",
+  "price": 67000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/umaid-bhawan-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/umaid-bhawan-palace/premium-suite-1.svg",
+   "assets/images/rooms/umaid-bhawan-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h8-r3",
+  "hotelId": "h8",
+  "type": "Royal Suite",
+  "price": 109000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/umaid-bhawan-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/umaid-bhawan-palace/royal-suite-1.svg",
+   "assets/images/rooms/umaid-bhawan-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h9-r1",
+  "hotelId": "h9",
+  "type": "Deluxe Room",
+  "price": 20000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/suryagarh/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/suryagarh/deluxe-room-1.svg",
+   "assets/images/rooms/suryagarh/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h9-r2",
+  "hotelId": "h9",
+  "type": "Premium Suite",
+  "price": 32000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/suryagarh/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/suryagarh/premium-suite-1.svg",
+   "assets/images/rooms/suryagarh/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h9-r3",
+  "hotelId": "h9",
+  "type": "Royal Suite",
+  "price": 52000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/suryagarh/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/suryagarh/royal-suite-1.svg",
+   "assets/images/rooms/suryagarh/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h10-r1",
+  "hotelId": "h10",
+  "type": "Deluxe Room",
+  "price": 16000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/taj-exotica-resort-spa/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-exotica-resort-spa/deluxe-room-1.svg",
+   "assets/images/rooms/taj-exotica-resort-spa/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h10-r2",
+  "hotelId": "h10",
+  "type": "Premium Suite",
+  "price": 25500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/taj-exotica-resort-spa/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-exotica-resort-spa/premium-suite-1.svg",
+   "assets/images/rooms/taj-exotica-resort-spa/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h10-r3",
+  "hotelId": "h10",
+  "type": "Royal Suite",
+  "price": 41500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/taj-exotica-resort-spa/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-exotica-resort-spa/royal-suite-1.svg",
+   "assets/images/rooms/taj-exotica-resort-spa/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h11-r1",
+  "hotelId": "h11",
+  "type": "Deluxe Room",
+  "price": 17000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/w-goa/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/w-goa/deluxe-room-1.svg",
+   "assets/images/rooms/w-goa/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h11-r2",
+  "hotelId": "h11",
+  "type": "Premium Suite",
+  "price": 27000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/w-goa/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/w-goa/premium-suite-1.svg",
+   "assets/images/rooms/w-goa/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h11-r3",
+  "hotelId": "h11",
+  "type": "Royal Suite",
+  "price": 44000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/w-goa/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/w-goa/royal-suite-1.svg",
+   "assets/images/rooms/w-goa/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h12-r1",
+  "hotelId": "h12",
+  "type": "Deluxe Room",
+  "price": 9000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/raheem-residency/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/raheem-residency/deluxe-room-1.svg",
+   "assets/images/rooms/raheem-residency/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h12-r2",
+  "hotelId": "h12",
+  "type": "Premium Suite",
+  "price": 14400,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/raheem-residency/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/raheem-residency/premium-suite-1.svg",
+   "assets/images/rooms/raheem-residency/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h12-r3",
+  "hotelId": "h12",
+  "type": "Royal Suite",
+  "price": 23400,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/raheem-residency/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/raheem-residency/royal-suite-1.svg",
+   "assets/images/rooms/raheem-residency/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h13-r1",
+  "hotelId": "h13",
+  "type": "Deluxe Room",
+  "price": 11000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/kumarakom-lake-resort/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/kumarakom-lake-resort/deluxe-room-1.svg",
+   "assets/images/rooms/kumarakom-lake-resort/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h13-r2",
+  "hotelId": "h13",
+  "type": "Premium Suite",
+  "price": 17500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/kumarakom-lake-resort/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/kumarakom-lake-resort/premium-suite-1.svg",
+   "assets/images/rooms/kumarakom-lake-resort/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h13-r3",
+  "hotelId": "h13",
+  "type": "Royal Suite",
+  "price": 28500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/kumarakom-lake-resort/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/kumarakom-lake-resort/royal-suite-1.svg",
+   "assets/images/rooms/kumarakom-lake-resort/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h14-r1",
+  "hotelId": "h14",
+  "type": "Deluxe Room",
+  "price": 13000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/taj-malabar-resort-spa/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-malabar-resort-spa/deluxe-room-1.svg",
+   "assets/images/rooms/taj-malabar-resort-spa/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h14-r2",
+  "hotelId": "h14",
+  "type": "Premium Suite",
+  "price": 21000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/taj-malabar-resort-spa/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-malabar-resort-spa/premium-suite-1.svg",
+   "assets/images/rooms/taj-malabar-resort-spa/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h14-r3",
+  "hotelId": "h14",
+  "type": "Royal Suite",
+  "price": 34000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/taj-malabar-resort-spa/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-malabar-resort-spa/royal-suite-1.svg",
+   "assets/images/rooms/taj-malabar-resort-spa/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h15-r1",
+  "hotelId": "h15",
+  "type": "Deluxe Room",
+  "price": 35000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-oberoi-amarvilas/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-amarvilas/deluxe-room-1.svg",
+   "assets/images/rooms/the-oberoi-amarvilas/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h15-r2",
+  "hotelId": "h15",
+  "type": "Premium Suite",
+  "price": 56000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-oberoi-amarvilas/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-amarvilas/premium-suite-1.svg",
+   "assets/images/rooms/the-oberoi-amarvilas/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h15-r3",
+  "hotelId": "h15",
+  "type": "Royal Suite",
+  "price": 91000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-oberoi-amarvilas/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-amarvilas/royal-suite-1.svg",
+   "assets/images/rooms/the-oberoi-amarvilas/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h16-r1",
+  "hotelId": "h16",
+  "type": "Deluxe Room",
+  "price": 14000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/brijrama-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/brijrama-palace/deluxe-room-1.svg",
+   "assets/images/rooms/brijrama-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h16-r2",
+  "hotelId": "h16",
+  "type": "Premium Suite",
+  "price": 22500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/brijrama-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/brijrama-palace/premium-suite-1.svg",
+   "assets/images/rooms/brijrama-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h16-r3",
+  "hotelId": "h16",
+  "type": "Royal Suite",
+  "price": 36500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/brijrama-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/brijrama-palace/royal-suite-1.svg",
+   "assets/images/rooms/brijrama-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h17-r1",
+  "hotelId": "h17",
+  "type": "Deluxe Room",
+  "price": 24000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/deluxe-room-1.svg",
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h17-r2",
+  "hotelId": "h17",
+  "type": "Premium Suite",
+  "price": 38500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/premium-suite-1.svg",
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h17-r3",
+  "hotelId": "h17",
+  "type": "Royal Suite",
+  "price": 62500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/royal-suite-1.svg",
+   "assets/images/rooms/wildflower-hall-shimla-in-the-himalayas/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h18-r1",
+  "hotelId": "h18",
+  "type": "Deluxe Room",
+  "price": 5500,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/aloha-on-the-ganges/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/aloha-on-the-ganges/deluxe-room-1.svg",
+   "assets/images/rooms/aloha-on-the-ganges/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h18-r2",
+  "hotelId": "h18",
+  "type": "Premium Suite",
+  "price": 8800,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/aloha-on-the-ganges/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/aloha-on-the-ganges/premium-suite-1.svg",
+   "assets/images/rooms/aloha-on-the-ganges/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h18-r3",
+  "hotelId": "h18",
+  "type": "Royal Suite",
+  "price": 14300,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/aloha-on-the-ganges/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/aloha-on-the-ganges/royal-suite-1.svg",
+   "assets/images/rooms/aloha-on-the-ganges/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h19-r1",
+  "hotelId": "h19",
+  "type": "Deluxe Room",
+  "price": 11000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/windamere-hotel/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/windamere-hotel/deluxe-room-1.svg",
+   "assets/images/rooms/windamere-hotel/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h19-r2",
+  "hotelId": "h19",
+  "type": "Premium Suite",
+  "price": 17500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/windamere-hotel/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/windamere-hotel/premium-suite-1.svg",
+   "assets/images/rooms/windamere-hotel/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h19-r3",
+  "hotelId": "h19",
+  "type": "Royal Suite",
+  "price": 28500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/windamere-hotel/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/windamere-hotel/royal-suite-1.svg",
+   "assets/images/rooms/windamere-hotel/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h20-r1",
+  "hotelId": "h20",
+  "type": "Deluxe Room",
+  "price": 14000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-oberoi-bengaluru/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-bengaluru/deluxe-room-1.svg",
+   "assets/images/rooms/the-oberoi-bengaluru/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h20-r2",
+  "hotelId": "h20",
+  "type": "Premium Suite",
+  "price": 22500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-oberoi-bengaluru/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-bengaluru/premium-suite-1.svg",
+   "assets/images/rooms/the-oberoi-bengaluru/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h20-r3",
+  "hotelId": "h20",
+  "type": "Royal Suite",
+  "price": 36500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-oberoi-bengaluru/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-bengaluru/royal-suite-1.svg",
+   "assets/images/rooms/the-oberoi-bengaluru/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h21-r1",
+  "hotelId": "h21",
+  "type": "Deluxe Room",
+  "price": 9500,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/lalitha-mahal-palace-hotel/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/lalitha-mahal-palace-hotel/deluxe-room-1.svg",
+   "assets/images/rooms/lalitha-mahal-palace-hotel/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h21-r2",
+  "hotelId": "h21",
+  "type": "Premium Suite",
+  "price": 15200,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/lalitha-mahal-palace-hotel/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/lalitha-mahal-palace-hotel/premium-suite-1.svg",
+   "assets/images/rooms/lalitha-mahal-palace-hotel/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h21-r3",
+  "hotelId": "h21",
+  "type": "Royal Suite",
+  "price": 24700,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/lalitha-mahal-palace-hotel/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/lalitha-mahal-palace-hotel/royal-suite-1.svg",
+   "assets/images/rooms/lalitha-mahal-palace-hotel/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h22-r1",
+  "hotelId": "h22",
+  "type": "Deluxe Room",
+  "price": 7800,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/hyatt-regency-ahmedabad/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/hyatt-regency-ahmedabad/deluxe-room-1.svg",
+   "assets/images/rooms/hyatt-regency-ahmedabad/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h22-r2",
+  "hotelId": "h22",
+  "type": "Premium Suite",
+  "price": 12500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/hyatt-regency-ahmedabad/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/hyatt-regency-ahmedabad/premium-suite-1.svg",
+   "assets/images/rooms/hyatt-regency-ahmedabad/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h22-r3",
+  "hotelId": "h22",
+  "type": "Royal Suite",
+  "price": 20300,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/hyatt-regency-ahmedabad/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/hyatt-regency-ahmedabad/royal-suite-1.svg",
+   "assets/images/rooms/hyatt-regency-ahmedabad/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h23-r1",
+  "hotelId": "h23",
+  "type": "Deluxe Room",
+  "price": 8500,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-house-of-mg/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-house-of-mg/deluxe-room-1.svg",
+   "assets/images/rooms/the-house-of-mg/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h23-r2",
+  "hotelId": "h23",
+  "type": "Premium Suite",
+  "price": 13600,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-house-of-mg/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-house-of-mg/premium-suite-1.svg",
+   "assets/images/rooms/the-house-of-mg/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h23-r3",
+  "hotelId": "h23",
+  "type": "Royal Suite",
+  "price": 22100,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-house-of-mg/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-house-of-mg/royal-suite-1.svg",
+   "assets/images/rooms/the-house-of-mg/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h24-r1",
+  "hotelId": "h24",
+  "type": "Deluxe Room",
+  "price": 13000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/the-oberoi-grand/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-grand/deluxe-room-1.svg",
+   "assets/images/rooms/the-oberoi-grand/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h24-r2",
+  "hotelId": "h24",
+  "type": "Premium Suite",
+  "price": 21000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/the-oberoi-grand/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-grand/premium-suite-1.svg",
+   "assets/images/rooms/the-oberoi-grand/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h24-r3",
+  "hotelId": "h24",
+  "type": "Royal Suite",
+  "price": 34000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/the-oberoi-grand/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/the-oberoi-grand/royal-suite-1.svg",
+   "assets/images/rooms/the-oberoi-grand/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h25-r1",
+  "hotelId": "h25",
+  "type": "Deluxe Room",
+  "price": 45000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/taj-falaknuma-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-falaknuma-palace/deluxe-room-1.svg",
+   "assets/images/rooms/taj-falaknuma-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h25-r2",
+  "hotelId": "h25",
+  "type": "Premium Suite",
+  "price": 72000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/taj-falaknuma-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-falaknuma-palace/premium-suite-1.svg",
+   "assets/images/rooms/taj-falaknuma-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h25-r3",
+  "hotelId": "h25",
+  "type": "Royal Suite",
+  "price": 117000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/taj-falaknuma-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/taj-falaknuma-palace/royal-suite-1.svg",
+   "assets/images/rooms/taj-falaknuma-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h26-r1",
+  "hotelId": "h26",
+  "type": "Deluxe Room",
+  "price": 14000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/itc-grand-chola/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/itc-grand-chola/deluxe-room-1.svg",
+   "assets/images/rooms/itc-grand-chola/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h26-r2",
+  "hotelId": "h26",
+  "type": "Premium Suite",
+  "price": 22500,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/itc-grand-chola/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/itc-grand-chola/premium-suite-1.svg",
+   "assets/images/rooms/itc-grand-chola/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h26-r3",
+  "hotelId": "h26",
+  "type": "Royal Suite",
+  "price": 36500,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/itc-grand-chola/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/itc-grand-chola/royal-suite-1.svg",
+   "assets/images/rooms/itc-grand-chola/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h27-r1",
+  "hotelId": "h27",
+  "type": "Deluxe Room",
+  "price": 28000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/evolve-back-kamalapura-palace/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/evolve-back-kamalapura-palace/deluxe-room-1.svg",
+   "assets/images/rooms/evolve-back-kamalapura-palace/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h27-r2",
+  "hotelId": "h27",
+  "type": "Premium Suite",
+  "price": 45000,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/evolve-back-kamalapura-palace/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/evolve-back-kamalapura-palace/premium-suite-1.svg",
+   "assets/images/rooms/evolve-back-kamalapura-palace/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h27-r3",
+  "hotelId": "h27",
+  "type": "Royal Suite",
+  "price": 73000,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/evolve-back-kamalapura-palace/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/evolve-back-kamalapura-palace/royal-suite-1.svg",
+   "assets/images/rooms/evolve-back-kamalapura-palace/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h28-r1",
+  "hotelId": "h28",
+  "type": "Deluxe Room",
+  "price": 9000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/mayfair-waves/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/mayfair-waves/deluxe-room-1.svg",
+   "assets/images/rooms/mayfair-waves/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h28-r2",
+  "hotelId": "h28",
+  "type": "Premium Suite",
+  "price": 14400,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/mayfair-waves/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/mayfair-waves/premium-suite-1.svg",
+   "assets/images/rooms/mayfair-waves/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h28-r3",
+  "hotelId": "h28",
+  "type": "Royal Suite",
+  "price": 23400,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/mayfair-waves/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/mayfair-waves/royal-suite-1.svg",
+   "assets/images/rooms/mayfair-waves/royal-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h29-r1",
+  "hotelId": "h29",
+  "type": "Deluxe Room",
+  "price": 7000,
+  "capacity": 2,
+  "units": 6,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower"
+  ],
+  "image": "assets/images/rooms/rann-riders/deluxe-room-1.svg",
+  "gallery": [
+   "assets/images/rooms/rann-riders/deluxe-room-1.svg",
+   "assets/images/rooms/rann-riders/deluxe-room-2.svg"
+  ]
+ },
+ {
+  "id": "h29-r2",
+  "hotelId": "h29",
+  "type": "Premium Suite",
+  "price": 11200,
+  "capacity": 3,
+  "units": 4,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Work Desk",
+   "Tea/Coffee Maker"
+  ],
+  "image": "assets/images/rooms/rann-riders/premium-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/rann-riders/premium-suite-1.svg",
+   "assets/images/rooms/rann-riders/premium-suite-2.svg"
+  ]
+ },
+ {
+  "id": "h29-r3",
+  "hotelId": "h29",
+  "type": "Royal Suite",
+  "price": 18200,
+  "capacity": 4,
+  "units": 2,
+  "active": true,
+  "amenities": [
+   "King/Twin Bed",
+   "Smart TV",
+   "Mini Bar",
+   "Rain Shower",
+   "Bathtub",
+   "Private Balcony",
+   "Butler Service"
+  ],
+  "image": "assets/images/rooms/rann-riders/royal-suite-1.svg",
+  "gallery": [
+   "assets/images/rooms/rann-riders/royal-suite-1.svg",
+   "assets/images/rooms/rann-riders/royal-suite-2.svg"
+  ]
+ }
+]

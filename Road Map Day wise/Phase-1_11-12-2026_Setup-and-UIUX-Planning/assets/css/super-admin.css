@@ -1,0 +1,4 @@
+/* Super admin theme: deeper ink sidebar with gold accent */
+.role-super .side{background:var(--ink2);border-right:0}.role-super .side a{color:#d6ece8}.role-super .side a:hover{background:rgba(255,255,255,.08)}.role-super .side a.on{background:linear-gradient(135deg,var(--gold),#f1c978);color:#3a2800;box-shadow:none}.role-super .side h6{color:#8fb5b0}.role-super .side .sl{background:var(--cream);border-radius:14px;margin-bottom:8px}.role-super .side .sfoot{background:rgba(255,255,255,.08);color:#d6ece8}
+.role-super .topbar h1:after{content:"Super Admin";font-family:'Plus Jakarta Sans';font-size:11px;background:var(--gold);color:#3a2800;padding:3px 10px;border-radius:99px;margin-left:12px;vertical-align:middle;font-weight:800}
+.ai-card{display:grid;gap:10px}.ai-card .st{display:flex;justify-content:space-between;align-items:center}.metric{display:flex;justify-content:space-between;font-size:14px;padding:6px 0;border-bottom:1px dashed var(--line)}

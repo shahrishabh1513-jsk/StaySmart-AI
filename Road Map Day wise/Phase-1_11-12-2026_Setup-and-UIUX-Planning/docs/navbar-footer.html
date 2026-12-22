@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Navbar and footer · The StaySmart AI</title>
+<meta name="description" content="The StaySmart AI: smart stays, smarter experiences across India.">
+<link rel="icon" href="../assets/logos/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/config.js"></script>
+</head>
+<body data-page="d-nav" data-realm="customer">
+<div data-include="header"></div>
+<main id="main"><section class="wrap page doc"><p class="crumbs"><span class="promo">Phase 1 · 11/12/2026</span></p><h1 class="h1">Navigation bar and footer</h1><p class="sub">Designed once as reusable components (<code>components/header.html</code>, <code>customer-navbar.html</code>, <code>footer.html</code>) and loaded on every page.</p>
+<h2>Navigation bar: guest</h2><div class="panel" style="padding:0;overflow:hidden"><header class="nav" style="position:static"><a class="brand" href="#"><img src="../assets/logos/logo.png" alt=""></a><nav class="links"><a class="on" href="#">Home</a><a href="#">Hotels</a><a href="#">Destinations</a><a href="#">Compare <span class="cmpc">2</span></a><a href="#">AI Concierge</a><a href="#">For hotels</a></nav><div class="acct"><a class="btn ghost sm" href="#">Login</a><a class="btn sm" href="#">Sign up</a></div></header></div>
+<h2>Navigation bar: signed in</h2><div class="panel" style="padding:0;overflow:hidden"><header class="nav" style="position:static"><a class="brand" href="#"><img src="../assets/logos/logo.png" alt=""></a><nav class="links"><a href="#">Dashboard</a><a class="on" href="#">Hotels</a><a href="#">Compare</a><a href="#">My Bookings</a><a href="#">Wishlist</a><a href="#">AI Concierge</a></nav><div class="acct"><button class="bell">🔔<span class="dot">2</span></button><img class="avimg" src="../assets/images/avatars/u3.svg" alt=""><span class="nm">Aarav</span><button class="btn ghost sm">Logout</button></div></header></div>
+<div class="cols2 mt"><div><h3 class="serif" style="font-size:24px;margin-bottom:10px">Mobile (live preview, 390px)</h3><iframe src="../index.html" title="Mobile preview" style="width:390px;max-width:100%;height:560px;border:8px solid var(--ink);border-radius:28px;background:#fff"></iframe></div>
+<div class="panel"><h3>Navbar specification</h3><dl class="kv"><dt>Behaviour</dt><dd>Sticky, 88% cream with blur, 1px line below</dd><dt>Logo</dt><dd>46px high, links to Home</dd><dt>Active link</dt><dd>Mist pill with teal text</dd><dt>Right side</dt><dd>Guest: Login + Sign up. Signed in: bell, avatar, name, Logout</dd><dt>Compare badge</dt><dd>Gold counter of selected hotels (max 3)</dd><dt>Mobile</dt><dd>Below 900px: burger opens the link list; Logout moves into the menu</dd><dt>Accessibility</dt><dd>Focus ring 3px teal, aria-labels on icon buttons</dd></dl></div></div>
+<h2>Footer</h2><p class="sub">Light mist block with four columns, then a deep-teal bar for copyright and credit. It is identical on every page.</p><div data-include="footer"></div>
+<div class="panel mt"><h3>Footer specification</h3><dl class="kv"><dt>Column 1</dt><dd>Logo, one-line promise, GitHub · Project · Email icon buttons</dd><dt>Column 2</dt><dd>Explore: all hotels and four popular cities</dd><dt>Column 3</dt><dd>My account and partner logins</dd><dt>Column 4</dt><dd>Team (CEO Rishabh Shah, Management Tanisha Mistry) and accepted payment badges</dd><dt>Bottom bar</dt><dd>© year The StaySmart AI · Designed and developed by RT1504</dd></dl></div></section></main>
+<div data-include="footer"></div>
+<script src="../assets/js/embedded.js"></script>
+<script src="../assets/js/app.js"></script>
+<script src="../assets/js/api.js"></script>
+<script src="../assets/js/validation.js"></script>
+<script src="../assets/js/notifications.js"></script>
+<script src="../assets/js/auth.js"></script>
+<script src="../assets/js/navigation.js"></script>
+<script src="../assets/js/charts.js"></script>
+<script src="../assets/js/chatbot.js"></script>
+<script src="../assets/js/wishlist.js"></script>
+<script src="../assets/js/recommendations.js"></script>
+<script src="../assets/js/reviews.js"></script>
+<script src="../assets/js/hotel-search.js"></script>
+<script src="../assets/js/hotel-details.js"></script>
+<script src="../assets/js/booking.js"></script>
+<script src="../assets/js/payment.js"></script>
+<script src="../assets/js/customer.js"></script>
+<script src="../assets/js/hotel-admin.js"></script>
+<script src="../assets/js/forecasting.js"></script>
+<script src="../assets/js/super-admin.js"></script>
+</body>
+</html>

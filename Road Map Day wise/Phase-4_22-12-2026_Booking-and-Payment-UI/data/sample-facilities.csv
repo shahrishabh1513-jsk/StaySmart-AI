@@ -1,0 +1,48 @@
+id,name,icon,scope,image
+f1,Free WiFi,📶,hotel,assets/images/amenities/free-wifi.svg
+f2,Air Conditioning,❄️,hotel,assets/images/amenities/air-conditioning.svg
+f3,Breakfast,🍳,hotel,assets/images/amenities/breakfast.svg
+f4,24x7 Room Service,🛎️,hotel,assets/images/amenities/24x7-room-service.svg
+f5,Spa,💆,hotel,assets/images/amenities/spa.svg
+f6,Infinity Pool,🏊,hotel,assets/images/amenities/infinity-pool.svg
+f7,Pool,🏊,hotel,assets/images/amenities/pool.svg
+f8,Fine Dining,🍽️,hotel,assets/images/amenities/fine-dining.svg
+f9,Airport Transfer,🚐,hotel,assets/images/amenities/airport-transfer.svg
+f10,Heritage Walk,🚶,hotel,assets/images/amenities/heritage-walk.svg
+f11,Rooftop Dining,🌇,hotel,assets/images/amenities/rooftop-dining.svg
+f12,Cultural Evenings,💃,hotel,assets/images/amenities/cultural-evenings.svg
+f13,Courtyard,🏛️,hotel,assets/images/amenities/courtyard.svg
+f14,Private Beach,🏖️,hotel,assets/images/amenities/private-beach.svg
+f15,Water Sports,🏄,hotel,assets/images/amenities/water-sports.svg
+f16,Beach Bar,🍹,hotel,assets/images/amenities/beach-bar.svg
+f17,Mountain View,🏔️,hotel,assets/images/amenities/mountain-view.svg
+f18,Bonfire,🔥,hotel,assets/images/amenities/bonfire.svg
+f19,Trek Desk,🥾,hotel,assets/images/amenities/trek-desk.svg
+f20,Fireplace,🪵,hotel,assets/images/amenities/fireplace.svg
+f21,Business Centre,💼,hotel,assets/images/amenities/business-centre.svg
+f22,Gym,🏋️,hotel,assets/images/amenities/gym.svg
+f23,Conference Hall,🎤,hotel,assets/images/amenities/conference-hall.svg
+f24,Houseboat Cruise,🛶,hotel,assets/images/amenities/houseboat-cruise.svg
+f25,Ayurveda Spa,🌿,hotel,assets/images/amenities/ayurveda-spa.svg
+f26,Yoga Deck,🧘,hotel,assets/images/amenities/yoga-deck.svg
+f27,Yoga & Meditation,🧘,hotel,assets/images/amenities/yoga-meditation.svg
+f28,Ganga Aarti View,🪔,hotel,assets/images/amenities/ganga-aarti-view.svg
+f29,Cafe,☕,hotel,assets/images/amenities/cafe.svg
+f30,Guided Tours,🧭,hotel,assets/images/amenities/guided-tours.svg
+f31,Parking,🅿️,hotel,assets/images/amenities/parking.svg
+f32,Pet Friendly,🐾,hotel,assets/images/amenities/pet-friendly.svg
+f33,EV Charging,🔌,hotel,assets/images/amenities/ev-charging.svg
+f34,Laundry,🧺,hotel,assets/images/amenities/laundry.svg
+f35,Kids Play Area,🎠,hotel,assets/images/amenities/kids-play-area.svg
+f36,King/Twin Bed,🛏️,room,assets/images/amenities/king-twin-bed.svg
+f37,Smart TV,📺,room,assets/images/amenities/smart-tv.svg
+f38,Mini Bar,🍾,room,assets/images/amenities/mini-bar.svg
+f39,Rain Shower,🚿,room,assets/images/amenities/rain-shower.svg
+f40,Work Desk,💻,room,assets/images/amenities/work-desk.svg
+f41,Tea/Coffee Maker,☕,room,assets/images/amenities/tea-coffee-maker.svg
+f42,Bathtub,🛁,room,assets/images/amenities/bathtub.svg
+f43,Private Balcony,🌅,room,assets/images/amenities/private-balcony.svg
+f44,Butler Service,🤵,room,assets/images/amenities/butler-service.svg
+f45,Safe,🔐,room,assets/images/amenities/safe.svg
+f46,Hair Dryer,💨,room,assets/images/amenities/hair-dryer.svg
+f47,Bathrobes,🥋,room,assets/images/amenities/bathrobes.svg

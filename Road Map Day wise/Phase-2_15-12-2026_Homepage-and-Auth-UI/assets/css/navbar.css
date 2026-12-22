@@ -1,0 +1,9 @@
+.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:22px;padding:10px max(22px,calc((100vw - 1180px)/2 + 22px));background:rgba(253,249,236,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand img{height:46px;display:block}.links{display:flex;gap:4px;margin-left:auto}
+.links a{padding:8px 14px;border-radius:99px;font-weight:600;color:var(--ink);transition:.2s}.links a:hover,.links a.on{background:var(--mist);color:var(--teal)}
+.acct{display:flex;align-items:center;gap:10px}.av{width:34px;height:34px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700}.nm{font-weight:600;color:var(--ink)}
+.burger{display:none;background:none;border:0;font-size:24px;color:var(--ink)}
+.nav .cmpc{background:var(--gold);color:#3a2800;border-radius:99px;padding:0 7px;font-size:11px;font-weight:800;margin-left:4px}
+.avimg{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid var(--mist)}.bell{position:relative;background:none;border:0;font-size:20px;cursor:pointer}.bell .dot{position:absolute;right:-2px;top:-2px;min-width:16px;height:16px;border-radius:99px;background:var(--red);color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center}
+.npanel{position:absolute;right:0;top:46px;width:310px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:8px;display:none;z-index:70;text-align:left}.npanel.open{display:block;animation:pop .2s}.npanel h5{padding:8px 10px;font-family:'DM Serif Display';font-size:18px;font-weight:400}.npanel p{padding:9px 10px;border-radius:10px;font-size:13px}.npanel p:hover{background:var(--mist)}.npanel small{display:block;color:var(--muted)}
+.acctw{position:relative}

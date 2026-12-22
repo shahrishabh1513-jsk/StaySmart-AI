@@ -1,0 +1,25 @@
+id,city,state,tagline,featured,image
+d1,Mumbai,Maharashtra,City of dreams by the sea,True,assets/images/destinations/mumbai.svg
+d2,New Delhi,Delhi,Heritage meets the capital,True,assets/images/destinations/new-delhi.svg
+d3,Jaipur,Rajasthan,The Pink City,True,assets/images/destinations/jaipur.svg
+d4,Udaipur,Rajasthan,City of lakes,True,assets/images/destinations/udaipur.svg
+d5,Jodhpur,Rajasthan,The Blue City,True,assets/images/destinations/jodhpur.svg
+d6,Jaisalmer,Rajasthan,The Golden City,True,assets/images/destinations/jaisalmer.svg
+d7,Goa,Goa,"Sun, sand and susegad",True,assets/images/destinations/goa.svg
+d8,Alappuzha,Kerala,Gateway to the backwaters,True,assets/images/destinations/alappuzha.svg
+d9,Kumarakom,Kerala,Lakes and birdsong,False,assets/images/destinations/kumarakom.svg
+d10,Kochi,Kerala,Queen of the Arabian Sea,False,assets/images/destinations/kochi.svg
+d11,Agra,Uttar Pradesh,Home of the Taj Mahal,False,assets/images/destinations/agra.svg
+d12,Varanasi,Uttar Pradesh,The spiritual capital,False,assets/images/destinations/varanasi.svg
+d13,Shimla,Himachal Pradesh,Queen of the hills,False,assets/images/destinations/shimla.svg
+d14,Rishikesh,Uttarakhand,Yoga capital of the world,False,assets/images/destinations/rishikesh.svg
+d15,Darjeeling,West Bengal,Tea gardens and Himalayan views,False,assets/images/destinations/darjeeling.svg
+d16,Bengaluru,Karnataka,Garden city and tech hub,False,assets/images/destinations/bengaluru.svg
+d17,Mysuru,Karnataka,City of palaces,False,assets/images/destinations/mysuru.svg
+d18,Ahmedabad,Gujarat,UNESCO heritage city,False,assets/images/destinations/ahmedabad.svg
+d19,Kolkata,West Bengal,City of joy,False,assets/images/destinations/kolkata.svg
+d20,Hyderabad,Telangana,City of pearls,False,assets/images/destinations/hyderabad.svg
+d21,Chennai,Tamil Nadu,Gateway to the south,False,assets/images/destinations/chennai.svg
+d22,Hampi,Karnataka,Ruins of an empire,False,assets/images/destinations/hampi.svg
+d23,Puri,Odisha,Temple town by the sea,False,assets/images/destinations/puri.svg
+d24,Dasada,Gujarat,Gateway to the Little Rann,False,assets/images/destinations/dasada.svg

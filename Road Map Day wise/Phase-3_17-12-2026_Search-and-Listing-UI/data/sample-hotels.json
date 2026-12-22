@@ -1,0 +1,1689 @@
+{
+ "hotels": [
+  {
+   "id": "h1",
+   "slug": "the-taj-mahal-palace",
+   "name": "The Taj Mahal Palace",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Apollo Bunder, Colaba",
+   "address": "Apollo Bunder, Colaba, Mumbai, Maharashtra, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 392,
+   "hue": 200,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "The Taj Mahal Palace is a luxury stay in Mumbai, overlooking the Gateway of India and the Arabian Sea. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-taj-mahal-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-taj-mahal-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-taj-mahal-palace/1.svg",
+    "assets/images/hotels/the-taj-mahal-palace/2.svg",
+    "assets/images/hotels/the-taj-mahal-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h2",
+   "slug": "the-oberoi-mumbai",
+   "name": "The Oberoi, Mumbai",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "area": "Nariman Point",
+   "address": "Nariman Point, Mumbai, Maharashtra, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.8,
+   "reviewCount": 399,
+   "hue": 210,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "The Oberoi, Mumbai is a luxury stay in Mumbai, on the Nariman Point waterfront beside the Arabian Sea. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-oberoi-mumbai@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-oberoi-mumbai/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-oberoi-mumbai/1.svg",
+    "assets/images/hotels/the-oberoi-mumbai/2.svg",
+    "assets/images/hotels/the-oberoi-mumbai/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h3",
+   "slug": "the-leela-palace-new-delhi",
+   "name": "The Leela Palace New Delhi",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "area": "Chanakyapuri",
+   "address": "Chanakyapuri, New Delhi, Delhi, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.8,
+   "reviewCount": 406,
+   "hue": 28,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "The Leela Palace New Delhi is a luxury stay in New Delhi, in the Diplomatic Enclave of Chanakyapuri. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-leela-palace-new-delhi@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-leela-palace-new-delhi/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-leela-palace-new-delhi/1.svg",
+    "assets/images/hotels/the-leela-palace-new-delhi/2.svg",
+    "assets/images/hotels/the-leela-palace-new-delhi/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h4",
+   "slug": "the-imperial",
+   "name": "The Imperial",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "area": "Janpath, Connaught Place",
+   "address": "Janpath, Connaught Place, New Delhi, Delhi, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 413,
+   "hue": 35,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "The Imperial is a heritage stay in New Delhi, a heritage address on Janpath, steps from Connaught Place. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-imperial@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-imperial/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-imperial/1.svg",
+    "assets/images/hotels/the-imperial/2.svg",
+    "assets/images/hotels/the-imperial/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h5",
+   "slug": "rambagh-palace",
+   "name": "Rambagh Palace",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "area": "Bhawani Singh Road",
+   "address": "Bhawani Singh Road, Jaipur, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 420,
+   "hue": 18,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Rambagh Palace is a heritage stay in Jaipur, a former royal residence set in landscaped gardens. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "rambagh-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/rambagh-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/rambagh-palace/1.svg",
+    "assets/images/hotels/rambagh-palace/2.svg",
+    "assets/images/hotels/rambagh-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h6",
+   "slug": "taj-lake-palace",
+   "name": "Taj Lake Palace",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "area": "Lake Pichola",
+   "address": "Lake Pichola, Udaipur, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 427,
+   "hue": 195,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Taj Lake Palace is a heritage stay in Udaipur, a marble palace floating on Lake Pichola. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "taj-lake-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/taj-lake-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/taj-lake-palace/1.svg",
+    "assets/images/hotels/taj-lake-palace/2.svg",
+    "assets/images/hotels/taj-lake-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h7",
+   "slug": "the-oberoi-udaivilas",
+   "name": "The Oberoi Udaivilas",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "area": "Haridasji Ki Magri, Lake Pichola",
+   "address": "Haridasji Ki Magri, Lake Pichola, Udaipur, Rajasthan, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 434,
+   "hue": 25,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "The Oberoi Udaivilas is a luxury stay in Udaipur, on the banks of Lake Pichola. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-oberoi-udaivilas@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-oberoi-udaivilas/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-oberoi-udaivilas/1.svg",
+    "assets/images/hotels/the-oberoi-udaivilas/2.svg",
+    "assets/images/hotels/the-oberoi-udaivilas/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h8",
+   "slug": "umaid-bhawan-palace",
+   "name": "Umaid Bhawan Palace",
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "area": "Circuit House Road",
+   "address": "Circuit House Road, Jodhpur, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 441,
+   "hue": 30,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Umaid Bhawan Palace is a heritage stay in Jodhpur, a palace that is part royal residence and part hotel. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "umaid-bhawan-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/umaid-bhawan-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/umaid-bhawan-palace/1.svg",
+    "assets/images/hotels/umaid-bhawan-palace/2.svg",
+    "assets/images/hotels/umaid-bhawan-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h9",
+   "slug": "suryagarh",
+   "name": "Suryagarh",
+   "city": "Jaisalmer",
+   "state": "Rajasthan",
+   "area": "Kahala Phata, Sam Road",
+   "address": "Kahala Phata, Sam Road, Jaisalmer, Rajasthan, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 448,
+   "hue": 40,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Suryagarh is a heritage stay in Jaisalmer, a fort-style desert hotel outside Jaisalmer. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "suryagarh@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/suryagarh/cover.svg",
+   "gallery": [
+    "assets/images/hotels/suryagarh/1.svg",
+    "assets/images/hotels/suryagarh/2.svg",
+    "assets/images/hotels/suryagarh/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h10",
+   "slug": "taj-exotica-resort-spa",
+   "name": "Taj Exotica Resort & Spa",
+   "city": "Goa",
+   "state": "Goa",
+   "area": "Benaulim Beach, South Goa",
+   "address": "Benaulim Beach, South Goa, Goa, India",
+   "category": "Beach",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 455,
+   "hue": 185,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Private Beach",
+    "Water Sports",
+    "Beach Bar",
+    "Pool"
+   ],
+   "description": "Taj Exotica Resort & Spa is a beach stay in Goa, a beachside resort on the south Goa coast. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "taj-exotica-resort-spa@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/taj-exotica-resort-spa/cover.svg",
+   "gallery": [
+    "assets/images/hotels/taj-exotica-resort-spa/1.svg",
+    "assets/images/hotels/taj-exotica-resort-spa/2.svg",
+    "assets/images/hotels/taj-exotica-resort-spa/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h11",
+   "slug": "w-goa",
+   "name": "W Goa",
+   "city": "Goa",
+   "state": "Goa",
+   "area": "Vagator Beach, North Goa",
+   "address": "Vagator Beach, North Goa, Goa, India",
+   "category": "Beach",
+   "stars": 5,
+   "rating": 4.6,
+   "reviewCount": 462,
+   "hue": 170,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Private Beach",
+    "Water Sports",
+    "Beach Bar",
+    "Pool"
+   ],
+   "description": "W Goa is a beach stay in Goa, a lifestyle beach hotel at Vagator. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "w-goa@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/w-goa/cover.svg",
+   "gallery": [
+    "assets/images/hotels/w-goa/1.svg",
+    "assets/images/hotels/w-goa/2.svg",
+    "assets/images/hotels/w-goa/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h12",
+   "slug": "raheem-residency",
+   "name": "Raheem Residency",
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "area": "Beach Road",
+   "address": "Beach Road, Alappuzha, Kerala, India",
+   "category": "Heritage",
+   "stars": 4,
+   "rating": 4.6,
+   "reviewCount": 428,
+   "hue": 150,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Raheem Residency is a heritage stay in Alappuzha, a restored heritage hotel in the gateway town to the backwaters. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "raheem-residency@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/raheem-residency/cover.svg",
+   "gallery": [
+    "assets/images/hotels/raheem-residency/1.svg",
+    "assets/images/hotels/raheem-residency/2.svg",
+    "assets/images/hotels/raheem-residency/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h13",
+   "slug": "kumarakom-lake-resort",
+   "name": "Kumarakom Lake Resort",
+   "city": "Kumarakom",
+   "state": "Kerala",
+   "area": "Vembanad Lake",
+   "address": "Vembanad Lake, Kumarakom, Kerala, India",
+   "category": "Resort",
+   "stars": 5,
+   "rating": 4.6,
+   "reviewCount": 476,
+   "hue": 160,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Houseboat Cruise",
+    "Ayurveda Spa",
+    "Yoga Deck",
+    "Pool"
+   ],
+   "description": "Kumarakom Lake Resort is a resort stay in Kumarakom, a lakeside resort on Vembanad Lake in the Kerala backwaters. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "kumarakom-lake-resort@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/kumarakom-lake-resort/cover.svg",
+   "gallery": [
+    "assets/images/hotels/kumarakom-lake-resort/1.svg",
+    "assets/images/hotels/kumarakom-lake-resort/2.svg",
+    "assets/images/hotels/kumarakom-lake-resort/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h14",
+   "slug": "taj-malabar-resort-spa",
+   "name": "Taj Malabar Resort & Spa",
+   "city": "Kochi",
+   "state": "Kerala",
+   "area": "Willingdon Island",
+   "address": "Willingdon Island, Kochi, Kerala, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.6,
+   "reviewCount": 483,
+   "hue": 190,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "Taj Malabar Resort & Spa is a luxury stay in Kochi, a waterfront resort on Willingdon Island facing Kochi harbour. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "taj-malabar-resort-spa@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/taj-malabar-resort-spa/cover.svg",
+   "gallery": [
+    "assets/images/hotels/taj-malabar-resort-spa/1.svg",
+    "assets/images/hotels/taj-malabar-resort-spa/2.svg",
+    "assets/images/hotels/taj-malabar-resort-spa/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h15",
+   "slug": "the-oberoi-amarvilas",
+   "name": "The Oberoi Amarvilas",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "area": "Taj East Gate Road",
+   "address": "Taj East Gate Road, Agra, Uttar Pradesh, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 490,
+   "hue": 22,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "The Oberoi Amarvilas is a luxury stay in Agra, with views of the Taj Mahal. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-oberoi-amarvilas@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-oberoi-amarvilas/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-oberoi-amarvilas/1.svg",
+    "assets/images/hotels/the-oberoi-amarvilas/2.svg",
+    "assets/images/hotels/the-oberoi-amarvilas/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h16",
+   "slug": "brijrama-palace",
+   "name": "BrijRama Palace",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "area": "Darbhanga Ghat",
+   "address": "Darbhanga Ghat, Varanasi, Uttar Pradesh, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 497,
+   "hue": 38,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "BrijRama Palace is a heritage stay in Varanasi, a palace hotel on the Ganges at Darbhanga Ghat. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "brijrama-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/brijrama-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/brijrama-palace/1.svg",
+    "assets/images/hotels/brijrama-palace/2.svg",
+    "assets/images/hotels/brijrama-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h17",
+   "slug": "wildflower-hall-shimla-in-the-himalayas",
+   "name": "Wildflower Hall, Shimla in the Himalayas",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "area": "Chharabra",
+   "address": "Chharabra, Shimla, Himachal Pradesh, India",
+   "category": "Hill",
+   "stars": 5,
+   "rating": 4.8,
+   "reviewCount": 504,
+   "hue": 150,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Mountain View",
+    "Bonfire",
+    "Trek Desk",
+    "Fireplace"
+   ],
+   "description": "Wildflower Hall, Shimla in the Himalayas is a hill stay in Shimla, a Himalayan hill resort above Shimla amid deodar forest. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "wildflower-hall-shimla-in-the-himalayas@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/wildflower-hall-shimla-in-the-himalayas/cover.svg",
+   "gallery": [
+    "assets/images/hotels/wildflower-hall-shimla-in-the-himalayas/1.svg",
+    "assets/images/hotels/wildflower-hall-shimla-in-the-himalayas/2.svg",
+    "assets/images/hotels/wildflower-hall-shimla-in-the-himalayas/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h18",
+   "slug": "aloha-on-the-ganges",
+   "name": "Aloha on the Ganges",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "area": "Tapovan",
+   "address": "Tapovan, Rishikesh, Uttarakhand, India",
+   "category": "River",
+   "stars": 4,
+   "rating": 4.4,
+   "reviewCount": 470,
+   "hue": 175,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Yoga & Meditation",
+    "Ganga Aarti View",
+    "Cafe",
+    "Guided Tours"
+   ],
+   "description": "Aloha on the Ganges is a river stay in Rishikesh, a riverside stay near the Ganges in Tapovan. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "aloha-on-the-ganges@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/aloha-on-the-ganges/cover.svg",
+   "gallery": [
+    "assets/images/hotels/aloha-on-the-ganges/1.svg",
+    "assets/images/hotels/aloha-on-the-ganges/2.svg",
+    "assets/images/hotels/aloha-on-the-ganges/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h19",
+   "slug": "windamere-hotel",
+   "name": "Windamere Hotel",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "area": "Observatory Hill",
+   "address": "Observatory Hill, Darjeeling, West Bengal, India",
+   "category": "Hill",
+   "stars": 4,
+   "rating": 4.6,
+   "reviewCount": 477,
+   "hue": 140,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Mountain View",
+    "Bonfire",
+    "Trek Desk",
+    "Fireplace"
+   ],
+   "description": "Windamere Hotel is a hill stay in Darjeeling, a colonial-era hill hotel on Observatory Hill. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "windamere-hotel@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/windamere-hotel/cover.svg",
+   "gallery": [
+    "assets/images/hotels/windamere-hotel/1.svg",
+    "assets/images/hotels/windamere-hotel/2.svg",
+    "assets/images/hotels/windamere-hotel/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h20",
+   "slug": "the-oberoi-bengaluru",
+   "name": "The Oberoi, Bengaluru",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "area": "MG Road",
+   "address": "MG Road, Bengaluru, Karnataka, India",
+   "category": "Business",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 525,
+   "hue": 180,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Business Centre",
+    "Gym",
+    "Conference Hall",
+    "Airport Transfer"
+   ],
+   "description": "The Oberoi, Bengaluru is a business stay in Bengaluru, a business and leisure hotel on MG Road. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-oberoi-bengaluru@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-oberoi-bengaluru/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-oberoi-bengaluru/1.svg",
+    "assets/images/hotels/the-oberoi-bengaluru/2.svg",
+    "assets/images/hotels/the-oberoi-bengaluru/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h21",
+   "slug": "lalitha-mahal-palace-hotel",
+   "name": "Lalitha Mahal Palace Hotel",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "area": "Siddhartha Nagar",
+   "address": "Siddhartha Nagar, Mysuru, Karnataka, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.5,
+   "reviewCount": 532,
+   "hue": 20,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Lalitha Mahal Palace Hotel is a heritage stay in Mysuru, a palace hotel at the foot of Chamundi Hill. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "lalitha-mahal-palace-hotel@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/lalitha-mahal-palace-hotel/cover.svg",
+   "gallery": [
+    "assets/images/hotels/lalitha-mahal-palace-hotel/1.svg",
+    "assets/images/hotels/lalitha-mahal-palace-hotel/2.svg",
+    "assets/images/hotels/lalitha-mahal-palace-hotel/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h22",
+   "slug": "hyatt-regency-ahmedabad",
+   "name": "Hyatt Regency Ahmedabad",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "area": "Ashram Road",
+   "address": "Ashram Road, Ahmedabad, Gujarat, India",
+   "category": "Business",
+   "stars": 5,
+   "rating": 4.5,
+   "reviewCount": 539,
+   "hue": 205,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Business Centre",
+    "Gym",
+    "Conference Hall",
+    "Airport Transfer"
+   ],
+   "description": "Hyatt Regency Ahmedabad is a business stay in Ahmedabad, a business hotel on Ashram Road near the Sabarmati. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "hyatt-regency-ahmedabad@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/hyatt-regency-ahmedabad/cover.svg",
+   "gallery": [
+    "assets/images/hotels/hyatt-regency-ahmedabad/1.svg",
+    "assets/images/hotels/hyatt-regency-ahmedabad/2.svg",
+    "assets/images/hotels/hyatt-regency-ahmedabad/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h23",
+   "slug": "the-house-of-mg",
+   "name": "The House of MG",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "area": "Lal Darwaza, Old City",
+   "address": "Lal Darwaza, Old City, Ahmedabad, Gujarat, India",
+   "category": "Heritage",
+   "stars": 4,
+   "rating": 4.6,
+   "reviewCount": 505,
+   "hue": 32,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "The House of MG is a heritage stay in Ahmedabad, a restored haveli in Ahmedabad's walled old city. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-house-of-mg@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/the-house-of-mg/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-house-of-mg/1.svg",
+    "assets/images/hotels/the-house-of-mg/2.svg",
+    "assets/images/hotels/the-house-of-mg/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h24",
+   "slug": "the-oberoi-grand",
+   "name": "The Oberoi Grand",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "area": "Jawaharlal Nehru Road",
+   "address": "Jawaharlal Nehru Road, Kolkata, West Bengal, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 553,
+   "hue": 24,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "The Oberoi Grand is a heritage stay in Kolkata, a grand heritage hotel on Chowringhee. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "the-oberoi-grand@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/the-oberoi-grand/cover.svg",
+   "gallery": [
+    "assets/images/hotels/the-oberoi-grand/1.svg",
+    "assets/images/hotels/the-oberoi-grand/2.svg",
+    "assets/images/hotels/the-oberoi-grand/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h25",
+   "slug": "taj-falaknuma-palace",
+   "name": "Taj Falaknuma Palace",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "area": "Engine Bowli, Falaknuma",
+   "address": "Engine Bowli, Falaknuma, Hyderabad, Telangana, India",
+   "category": "Heritage",
+   "stars": 5,
+   "rating": 4.9,
+   "reviewCount": 560,
+   "hue": 45,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Heritage Walk",
+    "Rooftop Dining",
+    "Cultural Evenings",
+    "Courtyard"
+   ],
+   "description": "Taj Falaknuma Palace is a heritage stay in Hyderabad, a palace hotel perched above Hyderabad. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "taj-falaknuma-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/taj-falaknuma-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/taj-falaknuma-palace/1.svg",
+    "assets/images/hotels/taj-falaknuma-palace/2.svg",
+    "assets/images/hotels/taj-falaknuma-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h26",
+   "slug": "itc-grand-chola",
+   "name": "ITC Grand Chola",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "area": "Guindy",
+   "address": "Guindy, Chennai, Tamil Nadu, India",
+   "category": "Luxury",
+   "stars": 5,
+   "rating": 4.7,
+   "reviewCount": 567,
+   "hue": 28,
+   "status": "approved",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Spa",
+    "Infinity Pool",
+    "Fine Dining",
+    "Airport Transfer"
+   ],
+   "description": "ITC Grand Chola is a luxury stay in Chennai, a landmark luxury hotel in Guindy. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "itc-grand-chola@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/itc-grand-chola/cover.svg",
+   "gallery": [
+    "assets/images/hotels/itc-grand-chola/1.svg",
+    "assets/images/hotels/itc-grand-chola/2.svg",
+    "assets/images/hotels/itc-grand-chola/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h27",
+   "slug": "evolve-back-kamalapura-palace",
+   "name": "Evolve Back Kamalapura Palace",
+   "city": "Hampi",
+   "state": "Karnataka",
+   "area": "Kamalapura",
+   "address": "Kamalapura, Hampi, Karnataka, India",
+   "category": "Resort",
+   "stars": 5,
+   "rating": 4.3,
+   "reviewCount": 0,
+   "hue": 30,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Houseboat Cruise",
+    "Ayurveda Spa",
+    "Yoga Deck",
+    "Pool"
+   ],
+   "description": "Evolve Back Kamalapura Palace is a resort stay in Hampi, a heritage-style resort near the Hampi ruins. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "evolve-back-kamalapura-palace@staysmart.in",
+   "checkIn": "14:00",
+   "checkOut": "12:00",
+   "image": "assets/images/hotels/evolve-back-kamalapura-palace/cover.svg",
+   "gallery": [
+    "assets/images/hotels/evolve-back-kamalapura-palace/1.svg",
+    "assets/images/hotels/evolve-back-kamalapura-palace/2.svg",
+    "assets/images/hotels/evolve-back-kamalapura-palace/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h28",
+   "slug": "mayfair-waves",
+   "name": "Mayfair Waves",
+   "city": "Puri",
+   "state": "Odisha",
+   "area": "Puri Beach",
+   "address": "Puri Beach, Puri, Odisha, India",
+   "category": "Beach",
+   "stars": 4,
+   "rating": 4.3,
+   "reviewCount": 0,
+   "hue": 195,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Private Beach",
+    "Water Sports",
+    "Beach Bar",
+    "Pool"
+   ],
+   "description": "Mayfair Waves is a beach stay in Puri, a beachside hotel in Puri. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "mayfair-waves@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/mayfair-waves/cover.svg",
+   "gallery": [
+    "assets/images/hotels/mayfair-waves/1.svg",
+    "assets/images/hotels/mayfair-waves/2.svg",
+    "assets/images/hotels/mayfair-waves/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  },
+  {
+   "id": "h29",
+   "slug": "rann-riders",
+   "name": "Rann Riders",
+   "city": "Dasada",
+   "state": "Gujarat",
+   "area": "Little Rann of Kutch",
+   "address": "Little Rann of Kutch, Dasada, Gujarat, India",
+   "category": "Resort",
+   "stars": 4,
+   "rating": 4.3,
+   "reviewCount": 0,
+   "hue": 38,
+   "status": "pending",
+   "amenities": [
+    "Free WiFi",
+    "Air Conditioning",
+    "Breakfast",
+    "24x7 Room Service",
+    "Houseboat Cruise",
+    "Ayurveda Spa",
+    "Yoga Deck",
+    "Pool"
+   ],
+   "description": "Rann Riders is a resort stay in Dasada, a safari resort at the edge of the Little Rann of Kutch. Rates, ratings and availability shown here are sample data for StaySmart AI.",
+   "phone": "+91 00000 00000",
+   "email": "rann-riders@staysmart.in",
+   "checkIn": "12:00",
+   "checkOut": "11:00",
+   "image": "assets/images/hotels/rann-riders/cover.svg",
+   "gallery": [
+    "assets/images/hotels/rann-riders/1.svg",
+    "assets/images/hotels/rann-riders/2.svg",
+    "assets/images/hotels/rann-riders/3.svg"
+   ],
+   "pricing": {
+    "weekend": 0,
+    "season": 0
+   }
+  }
+ ],
+ "destinations": [
+  {
+   "id": "d1",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "tagline": "City of dreams by the sea",
+   "featured": true,
+   "image": "assets/images/destinations/mumbai.svg"
+  },
+  {
+   "id": "d2",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "tagline": "Heritage meets the capital",
+   "featured": true,
+   "image": "assets/images/destinations/new-delhi.svg"
+  },
+  {
+   "id": "d3",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "tagline": "The Pink City",
+   "featured": true,
+   "image": "assets/images/destinations/jaipur.svg"
+  },
+  {
+   "id": "d4",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "tagline": "City of lakes",
+   "featured": true,
+   "image": "assets/images/destinations/udaipur.svg"
+  },
+  {
+   "id": "d5",
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "tagline": "The Blue City",
+   "featured": true,
+   "image": "assets/images/destinations/jodhpur.svg"
+  },
+  {
+   "id": "d6",
+   "city": "Jaisalmer",
+   "state": "Rajasthan",
+   "tagline": "The Golden City",
+   "featured": true,
+   "image": "assets/images/destinations/jaisalmer.svg"
+  },
+  {
+   "id": "d7",
+   "city": "Goa",
+   "state": "Goa",
+   "tagline": "Sun, sand and susegad",
+   "featured": true,
+   "image": "assets/images/destinations/goa.svg"
+  },
+  {
+   "id": "d8",
+   "city": "Alappuzha",
+   "state": "Kerala",
+   "tagline": "Gateway to the backwaters",
+   "featured": true,
+   "image": "assets/images/destinations/alappuzha.svg"
+  },
+  {
+   "id": "d9",
+   "city": "Kumarakom",
+   "state": "Kerala",
+   "tagline": "Lakes and birdsong",
+   "featured": false,
+   "image": "assets/images/destinations/kumarakom.svg"
+  },
+  {
+   "id": "d10",
+   "city": "Kochi",
+   "state": "Kerala",
+   "tagline": "Queen of the Arabian Sea",
+   "featured": false,
+   "image": "assets/images/destinations/kochi.svg"
+  },
+  {
+   "id": "d11",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "tagline": "Home of the Taj Mahal",
+   "featured": false,
+   "image": "assets/images/destinations/agra.svg"
+  },
+  {
+   "id": "d12",
+   "city": "Varanasi",
+   "state": "Uttar Pradesh",
+   "tagline": "The spiritual capital",
+   "featured": false,
+   "image": "assets/images/destinations/varanasi.svg"
+  },
+  {
+   "id": "d13",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "tagline": "Queen of the hills",
+   "featured": false,
+   "image": "assets/images/destinations/shimla.svg"
+  },
+  {
+   "id": "d14",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "tagline": "Yoga capital of the world",
+   "featured": false,
+   "image": "assets/images/destinations/rishikesh.svg"
+  },
+  {
+   "id": "d15",
+   "city": "Darjeeling",
+   "state": "West Bengal",
+   "tagline": "Tea gardens and Himalayan views",
+   "featured": false,
+   "image": "assets/images/destinations/darjeeling.svg"
+  },
+  {
+   "id": "d16",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "tagline": "Garden city and tech hub",
+   "featured": false,
+   "image": "assets/images/destinations/bengaluru.svg"
+  },
+  {
+   "id": "d17",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "tagline": "City of palaces",
+   "featured": false,
+   "image": "assets/images/destinations/mysuru.svg"
+  },
+  {
+   "id": "d18",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "tagline": "UNESCO heritage city",
+   "featured": false,
+   "image": "assets/images/destinations/ahmedabad.svg"
+  },
+  {
+   "id": "d19",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "tagline": "City of joy",
+   "featured": false,
+   "image": "assets/images/destinations/kolkata.svg"
+  },
+  {
+   "id": "d20",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "tagline": "City of pearls",
+   "featured": false,
+   "image": "assets/images/destinations/hyderabad.svg"
+  },
+  {
+   "id": "d21",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "tagline": "Gateway to the south",
+   "featured": false,
+   "image": "assets/images/destinations/chennai.svg"
+  },
+  {
+   "id": "d22",
+   "city": "Hampi",
+   "state": "Karnataka",
+   "tagline": "Ruins of an empire",
+   "featured": false,
+   "image": "assets/images/destinations/hampi.svg"
+  },
+  {
+   "id": "d23",
+   "city": "Puri",
+   "state": "Odisha",
+   "tagline": "Temple town by the sea",
+   "featured": false,
+   "image": "assets/images/destinations/puri.svg"
+  },
+  {
+   "id": "d24",
+   "city": "Dasada",
+   "state": "Gujarat",
+   "tagline": "Gateway to the Little Rann",
+   "featured": false,
+   "image": "assets/images/destinations/dasada.svg"
+  }
+ ],
+ "facilities": [
+  {
+   "id": "f1",
+   "name": "Free WiFi",
+   "icon": "📶",
+   "scope": "hotel",
+   "image": "assets/images/amenities/free-wifi.svg"
+  },
+  {
+   "id": "f2",
+   "name": "Air Conditioning",
+   "icon": "❄️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/air-conditioning.svg"
+  },
+  {
+   "id": "f3",
+   "name": "Breakfast",
+   "icon": "🍳",
+   "scope": "hotel",
+   "image": "assets/images/amenities/breakfast.svg"
+  },
+  {
+   "id": "f4",
+   "name": "24x7 Room Service",
+   "icon": "🛎️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/24x7-room-service.svg"
+  },
+  {
+   "id": "f5",
+   "name": "Spa",
+   "icon": "💆",
+   "scope": "hotel",
+   "image": "assets/images/amenities/spa.svg"
+  },
+  {
+   "id": "f6",
+   "name": "Infinity Pool",
+   "icon": "🏊",
+   "scope": "hotel",
+   "image": "assets/images/amenities/infinity-pool.svg"
+  },
+  {
+   "id": "f7",
+   "name": "Pool",
+   "icon": "🏊",
+   "scope": "hotel",
+   "image": "assets/images/amenities/pool.svg"
+  },
+  {
+   "id": "f8",
+   "name": "Fine Dining",
+   "icon": "🍽️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/fine-dining.svg"
+  },
+  {
+   "id": "f9",
+   "name": "Airport Transfer",
+   "icon": "🚐",
+   "scope": "hotel",
+   "image": "assets/images/amenities/airport-transfer.svg"
+  },
+  {
+   "id": "f10",
+   "name": "Heritage Walk",
+   "icon": "🚶",
+   "scope": "hotel",
+   "image": "assets/images/amenities/heritage-walk.svg"
+  },
+  {
+   "id": "f11",
+   "name": "Rooftop Dining",
+   "icon": "🌇",
+   "scope": "hotel",
+   "image": "assets/images/amenities/rooftop-dining.svg"
+  },
+  {
+   "id": "f12",
+   "name": "Cultural Evenings",
+   "icon": "💃",
+   "scope": "hotel",
+   "image": "assets/images/amenities/cultural-evenings.svg"
+  },
+  {
+   "id": "f13",
+   "name": "Courtyard",
+   "icon": "🏛️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/courtyard.svg"
+  },
+  {
+   "id": "f14",
+   "name": "Private Beach",
+   "icon": "🏖️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/private-beach.svg"
+  },
+  {
+   "id": "f15",
+   "name": "Water Sports",
+   "icon": "🏄",
+   "scope": "hotel",
+   "image": "assets/images/amenities/water-sports.svg"
+  },
+  {
+   "id": "f16",
+   "name": "Beach Bar",
+   "icon": "🍹",
+   "scope": "hotel",
+   "image": "assets/images/amenities/beach-bar.svg"
+  },
+  {
+   "id": "f17",
+   "name": "Mountain View",
+   "icon": "🏔️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/mountain-view.svg"
+  },
+  {
+   "id": "f18",
+   "name": "Bonfire",
+   "icon": "🔥",
+   "scope": "hotel",
+   "image": "assets/images/amenities/bonfire.svg"
+  },
+  {
+   "id": "f19",
+   "name": "Trek Desk",
+   "icon": "🥾",
+   "scope": "hotel",
+   "image": "assets/images/amenities/trek-desk.svg"
+  },
+  {
+   "id": "f20",
+   "name": "Fireplace",
+   "icon": "🪵",
+   "scope": "hotel",
+   "image": "assets/images/amenities/fireplace.svg"
+  },
+  {
+   "id": "f21",
+   "name": "Business Centre",
+   "icon": "💼",
+   "scope": "hotel",
+   "image": "assets/images/amenities/business-centre.svg"
+  },
+  {
+   "id": "f22",
+   "name": "Gym",
+   "icon": "🏋️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/gym.svg"
+  },
+  {
+   "id": "f23",
+   "name": "Conference Hall",
+   "icon": "🎤",
+   "scope": "hotel",
+   "image": "assets/images/amenities/conference-hall.svg"
+  },
+  {
+   "id": "f24",
+   "name": "Houseboat Cruise",
+   "icon": "🛶",
+   "scope": "hotel",
+   "image": "assets/images/amenities/houseboat-cruise.svg"
+  },
+  {
+   "id": "f25",
+   "name": "Ayurveda Spa",
+   "icon": "🌿",
+   "scope": "hotel",
+   "image": "assets/images/amenities/ayurveda-spa.svg"
+  },
+  {
+   "id": "f26",
+   "name": "Yoga Deck",
+   "icon": "🧘",
+   "scope": "hotel",
+   "image": "assets/images/amenities/yoga-deck.svg"
+  },
+  {
+   "id": "f27",
+   "name": "Yoga & Meditation",
+   "icon": "🧘",
+   "scope": "hotel",
+   "image": "assets/images/amenities/yoga-meditation.svg"
+  },
+  {
+   "id": "f28",
+   "name": "Ganga Aarti View",
+   "icon": "🪔",
+   "scope": "hotel",
+   "image": "assets/images/amenities/ganga-aarti-view.svg"
+  },
+  {
+   "id": "f29",
+   "name": "Cafe",
+   "icon": "☕",
+   "scope": "hotel",
+   "image": "assets/images/amenities/cafe.svg"
+  },
+  {
+   "id": "f30",
+   "name": "Guided Tours",
+   "icon": "🧭",
+   "scope": "hotel",
+   "image": "assets/images/amenities/guided-tours.svg"
+  },
+  {
+   "id": "f31",
+   "name": "Parking",
+   "icon": "🅿️",
+   "scope": "hotel",
+   "image": "assets/images/amenities/parking.svg"
+  },
+  {
+   "id": "f32",
+   "name": "Pet Friendly",
+   "icon": "🐾",
+   "scope": "hotel",
+   "image": "assets/images/amenities/pet-friendly.svg"
+  },
+  {
+   "id": "f33",
+   "name": "EV Charging",
+   "icon": "🔌",
+   "scope": "hotel",
+   "image": "assets/images/amenities/ev-charging.svg"
+  },
+  {
+   "id": "f34",
+   "name": "Laundry",
+   "icon": "🧺",
+   "scope": "hotel",
+   "image": "assets/images/amenities/laundry.svg"
+  },
+  {
+   "id": "f35",
+   "name": "Kids Play Area",
+   "icon": "🎠",
+   "scope": "hotel",
+   "image": "assets/images/amenities/kids-play-area.svg"
+  },
+  {
+   "id": "f36",
+   "name": "King/Twin Bed",
+   "icon": "🛏️",
+   "scope": "room",
+   "image": "assets/images/amenities/king-twin-bed.svg"
+  },
+  {
+   "id": "f37",
+   "name": "Smart TV",
+   "icon": "📺",
+   "scope": "room",
+   "image": "assets/images/amenities/smart-tv.svg"
+  },
+  {
+   "id": "f38",
+   "name": "Mini Bar",
+   "icon": "🍾",
+   "scope": "room",
+   "image": "assets/images/amenities/mini-bar.svg"
+  },
+  {
+   "id": "f39",
+   "name": "Rain Shower",
+   "icon": "🚿",
+   "scope": "room",
+   "image": "assets/images/amenities/rain-shower.svg"
+  },
+  {
+   "id": "f40",
+   "name": "Work Desk",
+   "icon": "💻",
+   "scope": "room",
+   "image": "assets/images/amenities/work-desk.svg"
+  },
+  {
+   "id": "f41",
+   "name": "Tea/Coffee Maker",
+   "icon": "☕",
+   "scope": "room",
+   "image": "assets/images/amenities/tea-coffee-maker.svg"
+  },
+  {
+   "id": "f42",
+   "name": "Bathtub",
+   "icon": "🛁",
+   "scope": "room",
+   "image": "assets/images/amenities/bathtub.svg"
+  },
+  {
+   "id": "f43",
+   "name": "Private Balcony",
+   "icon": "🌅",
+   "scope": "room",
+   "image": "assets/images/amenities/private-balcony.svg"
+  },
+  {
+   "id": "f44",
+   "name": "Butler Service",
+   "icon": "🤵",
+   "scope": "room",
+   "image": "assets/images/amenities/butler-service.svg"
+  },
+  {
+   "id": "f45",
+   "name": "Safe",
+   "icon": "🔐",
+   "scope": "room",
+   "image": "assets/images/amenities/safe.svg"
+  },
+  {
+   "id": "f46",
+   "name": "Hair Dryer",
+   "icon": "💨",
+   "scope": "room",
+   "image": "assets/images/amenities/hair-dryer.svg"
+  },
+  {
+   "id": "f47",
+   "name": "Bathrobes",
+   "icon": "🥋",
+   "scope": "room",
+   "image": "assets/images/amenities/bathrobes.svg"
+  }
+ ]
+}
